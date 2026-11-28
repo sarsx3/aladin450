@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Nov 2026, 02:03:22 AM BST",
-  "last_updated_iso": "2026-11-28T20:03:22.366Z",
+  "last_updated": "29 Nov 2026, 02:04:14 AM BST",
+  "last_updated_iso": "2026-11-28T20:04:14.251Z",
   "total_events": 90,
   "events": [
     {
@@ -1023,6 +1023,13 @@
           "name": "Server - 8",
           "url": "https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1795888869-0-0-e19e1ded9ec6c83546c8a74e16d21434",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
