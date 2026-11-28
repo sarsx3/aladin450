@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Nov 2026, 02:27:12 AM BST",
-  "last_updated_iso": "2026-11-28T20:27:12.545Z",
+  "last_updated": "29 Nov 2026, 02:28:14 AM BST",
+  "last_updated_iso": "2026-11-28T20:28:14.490Z",
   "total_events": 89,
   "events": [
     {
@@ -704,6 +704,13 @@
           "name": "Server - 3",
           "url": "http://193.47.62.50/hls/F888AAAQQQQaa.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SKY BUNDESLIGA - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd?|drmScheme=clearkey&drmLicense=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
