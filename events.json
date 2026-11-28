@@ -1,6 +1,6 @@
 {
-  "last_updated": "28 Nov 2026, 11:42:14 PM BST",
-  "last_updated_iso": "2026-11-28T17:42:14.157Z",
+  "last_updated": "28 Nov 2026, 11:43:20 PM BST",
+  "last_updated_iso": "2026-11-28T17:43:20.833Z",
   "total_events": 101,
   "events": [
     {
@@ -674,6 +674,20 @@
           "name": "Server - 1",
           "url": "https://live1.quickscoreboardz.com/live/channel33.flv?wsSecret=8d619f620a430ac0a99bc1f0dbbe1594&wsABSTime=1795922421",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel33/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "HD QUALITY",
+          "url": "https://www.rtmpcdn.com/live/6bb289ec-5111-4049-8994-590f323f1825.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "LOW QUALITY",
+          "url": "http://193.47.62.50/hls/FVFVFVA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
