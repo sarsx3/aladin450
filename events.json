@@ -1,6 +1,6 @@
 {
-  "last_updated": "28 Nov 2026, 11:39:17 PM BST",
-  "last_updated_iso": "2026-11-28T17:39:17.266Z",
+  "last_updated": "28 Nov 2026, 11:40:20 PM BST",
+  "last_updated_iso": "2026-11-28T17:40:20.851Z",
   "total_events": 101,
   "events": [
     {
@@ -244,6 +244,20 @@
         {
           "name": "Server - 5",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jn2ofkx3at/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd?|drmScheme=clearkey&drmLicense=ea52c5a01f5735dc8b82f6b6acae8583:73a08638449831101e9f36e009a33615",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "HD QUALITY",
+          "url": "https://chatgpt.hereisman.net/playlist/61269/load-playlist-multi?",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
