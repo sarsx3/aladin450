@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Nov 2026, 06:08:13 PM BST",
-  "last_updated_iso": "2026-11-29T12:08:13.839Z",
+  "last_updated": "29 Nov 2026, 06:09:14 PM BST",
+  "last_updated_iso": "2026-11-29T12:09:14.265Z",
   "total_events": 255,
   "events": [
     {
@@ -406,6 +406,13 @@
         {
           "name": "Server - 9",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://www.rtmpcdn.com/live/migu1.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
