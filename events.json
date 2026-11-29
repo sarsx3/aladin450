@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Nov 2026, 03:19:15 PM BST",
-  "last_updated_iso": "2026-11-29T09:19:15.660Z",
+  "last_updated": "29 Nov 2026, 03:20:24 PM BST",
+  "last_updated_iso": "2026-11-29T09:20:24.456Z",
   "total_events": 68,
   "events": [
     {
@@ -251,6 +251,13 @@
         {
           "name": "TEN CRICKET hd",
           "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/19.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "t sports hd",
+          "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
