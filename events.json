@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Nov 2026, 03:45:22 PM BST",
-  "last_updated_iso": "2026-11-29T09:45:22.165Z",
+  "last_updated": "29 Nov 2026, 03:46:14 PM BST",
+  "last_updated_iso": "2026-11-29T09:46:14.579Z",
   "total_events": 68,
   "events": [
     {
@@ -236,7 +236,7 @@
       "team1": "Sri Lanka A",
       "team2": "Pakistan A",
       "logo1": "https://img.sofascore.com/api/v1/team/187756/image",
-      "logo2": "",
+      "logo2": "https://img.sofascore.com/api/v1/team/187754/image",
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
       "isHot": false,
       "visibility": "public",
