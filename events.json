@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Nov 2026, 07:00:31 PM BST",
-  "last_updated_iso": "2026-11-29T13:00:31.872Z",
+  "last_updated": "29 Nov 2026, 07:01:12 PM BST",
+  "last_updated_iso": "2026-11-29T13:01:12.929Z",
   "total_events": 253,
   "events": [
     {
@@ -662,6 +662,13 @@
           "name": "Server - 2",
           "url": "https://live2.streamhaulcdn.com/livecdn/channel-9.flv?auth_key=3000001795951265-0-0-886d8a6ff802b35d022e5b844a004098",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SKY BUNDESLIGA - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd?|drmScheme=clearkey&drmLicense=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
