@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Nov 2026, 09:13:11 PM BST",
-  "last_updated_iso": "2026-11-29T15:13:11.045Z",
+  "last_updated": "29 Nov 2026, 09:14:14 PM BST",
+  "last_updated_iso": "2026-11-29T15:14:14.157Z",
   "total_events": 241,
   "events": [
     {
@@ -1735,6 +1735,13 @@
           "name": "Server - 2",
           "url": "http://193.47.62.41/hls/DIIII.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SONY SPORTS TEN 2 HD",
+          "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
