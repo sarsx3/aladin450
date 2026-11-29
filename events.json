@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Nov 2026, 02:11:11 AM BST",
-  "last_updated_iso": "2026-11-29T20:11:11.915Z",
+  "last_updated": "30 Nov 2026, 02:12:14 AM BST",
+  "last_updated_iso": "2026-11-29T20:12:14.333Z",
   "total_events": 218,
   "events": [
     {
@@ -1084,6 +1084,13 @@
           "name": "Server - 5",
           "url": "https://playback.livetl002.com/live/6a5b13ceb36a14387baeddaa.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
