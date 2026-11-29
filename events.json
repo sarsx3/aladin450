@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Nov 2026, 10:28:15 PM BST",
-  "last_updated_iso": "2026-11-29T16:28:15.718Z",
+  "last_updated": "29 Nov 2026, 10:29:11 PM BST",
+  "last_updated_iso": "2026-11-29T16:29:11.255Z",
   "total_events": 232,
   "events": [
     {
@@ -348,7 +348,7 @@
           "drm": ""
         },
         {
-          "name": "USA NETWORK HD",
+          "name": "hd quality",
           "url": "https://chatgpt.hereisman.net/playlist/61390/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
@@ -449,6 +449,13 @@
           "name": "Server - 14",
           "url": "https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1795958949-0-0-348b0c73ae4a6a2ddd6bca6a9a3e1f3b",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PREMIER LEAGUE+ HD",
+          "url": "https://chatgpt.hereisman.net/playlist/61417/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
