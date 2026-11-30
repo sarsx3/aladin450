@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Nov 2026, 06:53:13 PM BST",
-  "last_updated_iso": "2026-11-30T12:53:13.920Z",
+  "last_updated": "30 Nov 2026, 06:54:16 PM BST",
+  "last_updated_iso": "2026-11-30T12:54:16.494Z",
   "total_events": 203,
   "events": [
     {
@@ -485,6 +485,13 @@
           "name": "Server - 2",
           "url": "https://live2.streamhaulcdn.com/livecdn/channel-2.flv?auth_key=3000001796037588-0-0-c4f7caebfa7b774e6da3754d85d62b76",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://live2.zktsva.app/live/304565.m3u8",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
