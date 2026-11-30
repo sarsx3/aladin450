@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Nov 2026, 07:30:28 PM BST",
-  "last_updated_iso": "2026-11-30T13:30:28.177Z",
+  "last_updated": "30 Nov 2026, 07:31:16 PM BST",
+  "last_updated_iso": "2026-11-30T13:31:16.887Z",
   "total_events": 201,
   "events": [
     {
@@ -815,6 +815,20 @@
       "streams": []
     },
     {
+      "id": "3400",
+      "date": "01/12/2026",
+      "time": "2:00 PM",
+      "league": "Cricket | ODI International",
+      "team1": "South Africa",
+      "team2": "Bangladesh",
+      "logo1": "https://img.sofascore.com/api/v1/team/187747/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/187744/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/team/287712/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": []
+    },
+    {
       "id": "3399",
       "date": "01/12/2026",
       "time": "2:10 PM",
@@ -866,20 +880,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/3140/image",
       "logo2": "https://img.sofascore.com/api/v1/team/193616/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v7/Competitions/light/623",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
-    },
-    {
-      "id": "3400",
-      "date": "01/12/2026",
-      "time": "5:30 PM",
-      "league": "Cricket | ODI International",
-      "team1": "South Africa",
-      "team2": "Bangladesh",
-      "logo1": "https://img.sofascore.com/api/v1/team/187747/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187744/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/team/287712/image",
       "isHot": false,
       "visibility": "public",
       "streams": []
