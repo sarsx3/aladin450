@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Dec 2026, 04:37:13 AM BST",
-  "last_updated_iso": "2026-11-30T22:37:13.320Z",
+  "last_updated": "01 Dec 2026, 04:38:17 AM BST",
+  "last_updated_iso": "2026-11-30T22:38:17.252Z",
   "total_events": 232,
   "events": [
     {
@@ -271,6 +271,76 @@
         {
           "name": "sonyliv - kan",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796039492~acl=/*~id=94815688539485539773214270953570~hmac=7c4c7136d91f29d60b4f71a89ece5122a658b548c22b6822812f1093add272ab",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd?|drmScheme=clearkey&drmLicense=43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hed8mh05ti/out/v1/6cd1914a64e64eebad539bfb21bb830a/cenc.mpd?|drmScheme=clearkey&drmLicense=1b675a7480ee016e64d79b7f76fd1312:8deba1529d0c7d3119108e2ba136a5a4",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hed8mh05ti/out/v1/6cd1914a64e64eebad539bfb21bb830a/cenc.mpd?|drmScheme=clearkey&drmLicense=1b675a7480ee016e64d79b7f76fd1312:8deba1529d0c7d3119108e2ba136a5a4",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd?|drmScheme=clearkey&drmLicense=43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - eng",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796120188~acl=/*~id=94459204753725242190955557132131~hmac=f8c6ca286974483b1ab850b5212c29c1090237096322d07f146fa0e95bde36f5",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - hin",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796120188~acl=/*~id=94459204753725242190955557132131~hmac=f8c6ca286974483b1ab850b5212c29c1090237096322d07f146fa0e95bde36f5",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - tam",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_3011/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796120188~acl=/*~id=94459204753725242190955557132131~hmac=f8c6ca286974483b1ab850b5212c29c1090237096322d07f146fa0e95bde36f5",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - tel",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_3011/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796120188~acl=/*~id=94459204753725242190955557132131~hmac=f8c6ca286974483b1ab850b5212c29c1090237096322d07f146fa0e95bde36f5",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - kan",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_3011/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796120188~acl=/*~id=94459204753725242190955557132131~hmac=f8c6ca286974483b1ab850b5212c29c1090237096322d07f146fa0e95bde36f5",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
