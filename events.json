@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Nov 2026, 09:35:18 PM BST",
-  "last_updated_iso": "2026-11-30T15:35:18.083Z",
+  "last_updated": "30 Nov 2026, 09:36:15 PM BST",
+  "last_updated_iso": "2026-11-30T15:36:15.264Z",
   "total_events": 196,
   "events": [
     {
@@ -947,6 +947,41 @@
           "name": "Server - 4",
           "url": "https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001796052075-0-0-8a1208dbe53a446cdbb56382869d383a",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1796054230-0-0-16d4068230eed9658928c4343b6589e8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 6",
+          "url": "https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=2fb4d8fd7794150eb502ad666bc02827&txTime=6b0dd0a1",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 7",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 8",
+          "url": "https://playback.livetl002.com/live/69aa9525f5ec459ae275b43f.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 9",
+          "url": "https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=8b55a2b8e3c078380f91a39781f659a2&txTime=6b0de326",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
