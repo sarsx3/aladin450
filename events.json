@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Nov 2026, 09:25:26 PM BST",
-  "last_updated_iso": "2026-11-30T15:25:26.340Z",
+  "last_updated": "30 Nov 2026, 09:26:15 PM BST",
+  "last_updated_iso": "2026-11-30T15:26:15.875Z",
   "total_events": 196,
   "events": [
     {
@@ -541,6 +541,13 @@
         {
           "name": "Server - 5",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "D SPORTS + FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd?|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
