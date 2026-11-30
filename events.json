@@ -1,7 +1,7 @@
 {
-  "last_updated": "30 Nov 2026, 07:19:13 PM BST",
-  "last_updated_iso": "2026-11-30T13:19:13.160Z",
-  "total_events": 203,
+  "last_updated": "30 Nov 2026, 07:20:22 PM BST",
+  "last_updated_iso": "2026-11-30T13:20:22.963Z",
+  "total_events": 202,
   "events": [
     {
       "id": "3123",
@@ -634,20 +634,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2689/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2686/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
-    },
-    {
-      "id": "3361",
-      "date": "30/11/2026",
-      "time": "7:25 PM",
-      "league": "Football | King's Cup",
-      "team1": "Al Jabalain",
-      "team2": "Al-Ittihad Club",
-      "logo1": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/28905",
-      "logo2": "https://img.sofascore.com/api/v1/team/34315/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v2/Competitions/light/5501",
       "isHot": false,
       "visibility": "public",
       "streams": []
