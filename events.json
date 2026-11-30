@@ -1,7 +1,7 @@
 {
-  "last_updated": "30 Nov 2026, 10:18:16 PM BST",
-  "last_updated_iso": "2026-11-30T16:18:16.332Z",
-  "total_events": 195,
+  "last_updated": "30 Nov 2026, 10:19:17 PM BST",
+  "last_updated_iso": "2026-11-30T16:19:17.527Z",
+  "total_events": 194,
   "events": [
     {
       "id": "3123",
@@ -719,56 +719,6 @@
         {
           "name": "willow - alt",
           "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/pmsdyytxdo/out/v1/75de9f2b0eca4126841e37a79de349d9/cenc.mpd?|drmScheme=clearkey&drmLicense=7b77922064cbf2fd7bfd04485096a79b:6fbe6b06db70ac74342d78fa231ce9d5",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
-      "id": "3372",
-      "date": "30/11/2026",
-      "time": "8:00 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Northeast United",
-      "team2": "Punjab FC",
-      "logo1": "https://img.sofascore.com/api/v1/team/174602/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/230661/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel20.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live2.streamhaulcdn.com/livecdn/channel-20.flv?auth_key=3000001796041395-0-0-394c478a4721366c5f23db7c62d81f11",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.41/hls/GTTTT.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd?|drmScheme=clearkey&drmLicense=9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - alt",
-          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd?|drmScheme=clearkey&drmLicense=9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
