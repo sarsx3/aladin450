@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Dec 2026, 12:08:15 AM BST",
-  "last_updated_iso": "2026-11-30T18:08:15.710Z",
+  "last_updated": "01 Dec 2026, 12:09:18 AM BST",
+  "last_updated_iso": "2026-11-30T18:09:18.356Z",
   "total_events": 240,
   "events": [
     {
@@ -371,6 +371,34 @@
           "name": "low quality",
           "url": "http://193.47.62.50/hls/E222AAA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1sx9ernbc/out/v1/2953869322f4430e8d75d128c2b1e5cc/cenc.mpd?|drmScheme=clearkey&drmLicense=005745feb151803e3f373622d2c38095:2356f7cf4bf9f9fb6f626cbc9a7f4f64",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PARAMOUNT+ FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lnxwopjvgy/out/v1/193366453907480384374d04a9960562/cenc.mpd?|drmScheme=clearkey&drmLicense=1492ad31c48297f3b7bad9f0df76e30f:a773e62920eceeeaf23ba9471ed75f5b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FUBO SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd?|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN ITALIA FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xq6xhojksn/out/v1/2e29694062574fea9f9cad0e745f3883/cenc.mpd?|drmScheme=clearkey&drmLicense=273fed049ac760849c82f0fd277e93f2:e4d7a6e4c725aa1375da154e90a94e9a",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
