@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Dec 2026, 04:03:13 PM BST",
-  "last_updated_iso": "2026-12-01T10:03:13.139Z",
+  "last_updated": "01 Dec 2026, 04:04:14 PM BST",
+  "last_updated_iso": "2026-12-01T10:04:14.001Z",
   "total_events": 231,
   "events": [
     {
@@ -269,6 +269,34 @@
           "name": "Server - 4",
           "url": "https://live2.streamhaulcdn.com/livecdn/channel-1.flv?auth_key=3000001796116941-0-0-756d7cbe5fdeba1dbb478c04a34e0047",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796122389-0-0-8425a29b37e264a1e3e56638e87eab90",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 6",
+          "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796122269-0-0-aeedb7ab1b80dffe2c2fd6f428987f5f",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 7",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
