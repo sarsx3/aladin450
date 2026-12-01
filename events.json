@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Dec 2026, 01:36:14 PM BST",
-  "last_updated_iso": "2026-12-01T07:36:14.416Z",
+  "last_updated": "01 Dec 2026, 01:37:13 PM BST",
+  "last_updated_iso": "2026-12-01T07:37:13.407Z",
   "total_events": 231,
   "events": [
     {
@@ -54,6 +54,20 @@
         {
           "name": "T SPORTS HD",
           "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd?|drmScheme=clearkey&drmLicense=925e517ea162815b40767cb4f5571db4:441da8442a6ed382e949b81921307658",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd?|drmScheme=clearkey&drmLicense=925e517ea162815b40767cb4f5571db4:441da8442a6ed382e949b81921307658",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
