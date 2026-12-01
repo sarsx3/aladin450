@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Dec 2026, 04:08:16 PM BST",
-  "last_updated_iso": "2026-12-01T10:08:16.376Z",
+  "last_updated": "01 Dec 2026, 04:09:26 PM BST",
+  "last_updated_iso": "2026-12-01T10:09:26.234Z",
   "total_events": 231,
   "events": [
     {
@@ -176,6 +176,13 @@
           "name": "Server - 4",
           "url": "https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1796122209-0-0-fd79e51594ad6715239028f4103d3118",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
