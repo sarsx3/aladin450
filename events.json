@@ -1,7 +1,7 @@
 {
-  "last_updated": "01 Dec 2026, 06:40:21 PM BST",
-  "last_updated_iso": "2026-12-01T12:40:21.970Z",
-  "total_events": 227,
+  "last_updated": "01 Dec 2026, 06:41:14 PM BST",
+  "last_updated_iso": "2026-12-01T12:41:14.379Z",
+  "total_events": 226,
   "events": [
     {
       "id": "3400",
@@ -415,20 +415,6 @@
           "drm": ""
         }
       ]
-    },
-    {
-      "id": "3392",
-      "date": "01/12/2026",
-      "time": "7:20 PM",
-      "league": "Football | King's Cup",
-      "team1": "Al-Taawon",
-      "team2": "Al Wehda Mecca",
-      "logo1": "https://img.sofascore.com/api/v1/team/56021/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/267967/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v2/Competitions/light/5501",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
     },
     {
       "id": "3384",
