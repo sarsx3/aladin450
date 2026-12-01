@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Dec 2026, 11:38:24 PM BST",
-  "last_updated_iso": "2026-12-01T17:38:24.422Z",
+  "last_updated": "01 Dec 2026, 11:39:13 PM BST",
+  "last_updated_iso": "2026-12-01T17:39:13.941Z",
   "total_events": 212,
   "events": [
     {
@@ -322,7 +322,22 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/329/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel9.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-9.flv?auth_key=3000001796142347-0-0-63718d8c6d2fed4823c2e0c545b6c7a1",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3428",
