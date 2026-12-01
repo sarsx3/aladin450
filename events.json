@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Dec 2026, 10:19:18 PM BST",
-  "last_updated_iso": "2026-12-01T16:19:18.624Z",
+  "last_updated": "01 Dec 2026, 10:20:23 PM BST",
+  "last_updated_iso": "2026-12-01T16:20:23.075Z",
   "total_events": 216,
   "events": [
     {
@@ -1437,9 +1437,9 @@
       "time": "2:10 PM",
       "league": "Cricket | Women's Big Bash League",
       "team1": "Perth Scorchers Women",
-      "team2": "TBC",
+      "team2": "Brisbane Heat Women",
       "logo1": "https://img.sofascore.com/api/v1/team/274890/image",
-      "logo2": "",
+      "logo2": "https://img.sofascore.com/api/v1/team/274884/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image",
       "isHot": false,
       "visibility": "public",
