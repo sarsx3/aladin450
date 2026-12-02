@@ -1,7 +1,7 @@
 {
-  "last_updated": "03 Dec 2026, 02:30:32 AM BST",
-  "last_updated_iso": "2026-12-02T20:30:32.494Z",
-  "total_events": 272,
+  "last_updated": "03 Dec 2026, 02:31:17 AM BST",
+  "last_updated_iso": "2026-12-02T20:31:17.704Z",
+  "total_events": 276,
   "events": [
     {
       "id": "3472",
@@ -1607,6 +1607,34 @@
       "streams": []
     },
     {
+      "id": "3715",
+      "date": "03/12/2026",
+      "time": "7:00 PM",
+      "league": "Football | U17 World Championship",
+      "team1": "Italy U17",
+      "team2": "Belgium U17",
+      "logo1": "https://img.sofascore.com/api/v1/team/4707/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4717/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": []
+    },
+    {
+      "id": "3716",
+      "date": "03/12/2026",
+      "time": "8:00 PM",
+      "league": "Football | U17 World Championship",
+      "team1": "Croatia U17",
+      "team2": "Argentina U17",
+      "logo1": "https://img.sofascore.com/api/v1/team/4715/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4819/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": []
+    },
+    {
       "id": "3486",
       "date": "03/12/2026",
       "time": "8:30 PM",
@@ -1646,6 +1674,34 @@
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
       "isHot": false,
       "visibility": "public",
+      "streams": []
+    },
+    {
+      "id": "3717",
+      "date": "03/12/2026",
+      "time": "9:00 PM",
+      "league": "Football | U17 World Championship",
+      "team1": "Brazil U17",
+      "team2": "Morocco U17",
+      "logo1": "https://img.sofascore.com/api/v1/team/4748/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4778/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": []
+    },
+    {
+      "id": "3718",
+      "date": "03/12/2026",
+      "time": "10:00 PM",
+      "league": "Football | U17 World Championship",
+      "team1": "Spain U17",
+      "team2": "Ireland U17",
+      "logo1": "https://img.sofascore.com/api/v1/team/4698/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4693/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+      "isHot": false,
+      "visibility": "unpublic",
       "streams": []
     },
     {
