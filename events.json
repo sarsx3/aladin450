@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Dec 2026, 11:39:16 PM BST",
-  "last_updated_iso": "2026-12-02T17:39:16.459Z",
+  "last_updated": "02 Dec 2026, 11:40:29 PM BST",
+  "last_updated_iso": "2026-12-02T17:40:29.949Z",
   "total_events": 279,
   "events": [
     {
@@ -412,7 +412,15 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/329/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "hd quality",
+          "url": "https://live1.quickscoreboardz.com/live/channel37.flv?wsSecret=dd2e6235f3cf954c9b0a351c2fcd774f&wsABSTime=1796275507",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel37/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3471",
@@ -426,7 +434,15 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/329/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "hd quality",
+          "url": "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=72e58e7d8f3e34fc1340315261e38e6b&wsABSTime=1796275540",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3472",
