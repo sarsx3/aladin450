@@ -1,6 +1,6 @@
 {
-  "last_updated": "03 Dec 2026, 01:54:16 AM BST",
-  "last_updated_iso": "2026-12-02T19:54:16.643Z",
+  "last_updated": "03 Dec 2026, 01:55:26 AM BST",
+  "last_updated_iso": "2026-12-02T19:55:26.519Z",
   "total_events": 275,
   "events": [
     {
@@ -767,6 +767,27 @@
           "name": "SKY SPORTS FHD",
           "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PEACOCK ENG FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3xjsv4yf9/out/v1/f80d66269b7949eb81e843155be6f64b/cenc.mpd?|drmScheme=clearkey&drmLicense=859b81b00fee900837b9e357e125d5a2:5ad61da7fa942289343e52bc1b25af5c",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FUBO SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d9pjraagpr/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd?|drmScheme=clearkey&drmLicense=c9d710c63c2d1aa8d74ad033cf738a40:a26a62f05bd472a1509518666892d0be",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PEACOCK TV+ HD",
+          "url": "https://chatgpt.hereisman.net/playlist/61658/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
