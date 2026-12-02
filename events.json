@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Dec 2026, 09:03:14 PM BST",
-  "last_updated_iso": "2026-12-02T15:03:14.804Z",
+  "last_updated": "02 Dec 2026, 09:04:16 PM BST",
+  "last_updated_iso": "2026-12-02T15:04:16.376Z",
   "total_events": 279,
   "events": [
     {
@@ -64,6 +64,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "Yjg5NmRlYjdhNjVmM2U5Y2JjN2E5NzBkNjMxNTc3ZGQ6ODE5NGIyOGVjODFkNGM3NWY5NWM3NDA3NmM5ZTdiNmE="
+        },
+        {
+          "name": "fancode - Aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
