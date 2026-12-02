@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Dec 2026, 03:35:23 PM BST",
-  "last_updated_iso": "2026-12-02T09:35:23.995Z",
+  "last_updated": "02 Dec 2026, 03:36:18 PM BST",
+  "last_updated_iso": "2026-12-02T09:36:18.928Z",
   "total_events": 183,
   "events": [
     {
@@ -112,6 +112,20 @@
           "name": "Server - 2",
           "url": "https://live2.streamhaulcdn.com/livecdn/channel-15.flv?auth_key=3000001796188911-0-0-b5890e83ac283c8b494494a2f3200713",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-9912140_lhd.m3u8?auth_key=1796202369-0-0-7eac217c6a0bdae3577594d16d262053",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
