@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Dec 2026, 03:38:18 PM BST",
-  "last_updated_iso": "2026-12-02T09:38:18.900Z",
+  "last_updated": "02 Dec 2026, 03:39:15 PM BST",
+  "last_updated_iso": "2026-12-02T09:39:15.056Z",
   "total_events": 183,
   "events": [
     {
@@ -198,6 +198,27 @@
           "name": "Server - 3",
           "url": "https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001796189183-0-0-c86f913bd4acb1062d71d7027179cf10",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796202849-0-0-42e9336da84abd701f316c35874645d8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=317a5dbcc755fc8cc1df04da8324065f&txTime=6b10264a",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 6",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
