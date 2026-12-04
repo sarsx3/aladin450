@@ -1,7 +1,7 @@
 {
-  "last_updated": "04 Dec 2026, 02:12:14 PM BST",
-  "last_updated_iso": "2026-12-04T08:12:14.129Z",
-  "total_events": 218,
+  "last_updated": "04 Dec 2026, 02:13:13 PM BST",
+  "last_updated_iso": "2026-12-04T08:13:13.334Z",
+  "total_events": 222,
   "events": [
     {
       "id": "3490",
@@ -60,6 +60,20 @@
       "streams": []
     },
     {
+      "id": "3719",
+      "date": "04/12/2026",
+      "time": "7:00 PM",
+      "league": "Football | U17 World Championship",
+      "team1": "Mali U17",
+      "team2": "Venezuela U17",
+      "logo1": "https://img.sofascore.com/api/v1/team/4831/image",
+      "logo2": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v13/Competitors/5072",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": []
+    },
+    {
       "id": "3491",
       "date": "04/12/2026",
       "time": "8:00 PM",
@@ -71,6 +85,20 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
       "isHot": false,
       "visibility": "public",
+      "streams": []
+    },
+    {
+      "id": "3720",
+      "date": "04/12/2026",
+      "time": "8:00 PM",
+      "league": "Football | U17 World Championship",
+      "team1": "Greece U17",
+      "team2": "Senegal U17",
+      "logo1": "https://img.sofascore.com/api/v1/team/4710/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4739/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+      "isHot": false,
+      "visibility": "unpublic",
       "streams": []
     },
     {
@@ -88,6 +116,20 @@
       "streams": []
     },
     {
+      "id": "3721",
+      "date": "04/12/2026",
+      "time": "9:00 PM",
+      "league": "Football | U17 World Championship",
+      "team1": "Serbia U17",
+      "team2": "France U17",
+      "logo1": "https://img.sofascore.com/api/v1/team/6355/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4481/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": []
+    },
+    {
       "id": "3495",
       "date": "04/12/2026",
       "time": "9:15 PM",
@@ -99,6 +141,20 @@
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
       "isHot": false,
       "visibility": "public",
+      "streams": []
+    },
+    {
+      "id": "3722",
+      "date": "04/12/2026",
+      "time": "10:00 PM",
+      "league": "Football | U17 World Championship",
+      "team1": "Japan U17",
+      "team2": "Colombia U17",
+      "logo1": "https://img.sofascore.com/api/v1/team/4770/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4820/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+      "isHot": false,
+      "visibility": "unpublic",
       "streams": []
     },
     {
