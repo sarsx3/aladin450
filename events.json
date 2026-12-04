@@ -1,6 +1,6 @@
 {
-  "last_updated": "05 Dec 2026, 02:22:14 AM BST",
-  "last_updated_iso": "2026-12-04T20:22:14.734Z",
+  "last_updated": "05 Dec 2026, 02:23:11 AM BST",
+  "last_updated_iso": "2026-12-04T20:23:11.789Z",
   "total_events": 235,
   "events": [
     {
@@ -395,6 +395,20 @@
           "name": "Server - 5",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563725_gqzm.m3u8?auth_key=1796417120-0-0-2da6f92d844d52b729c5ff5ef1fa97fb&token=6b3990f03b9fd444&device=4&platform=rrty",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "low quality",
+          "url": "http://193.47.62.59/hls/F777AAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
