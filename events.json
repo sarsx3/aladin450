@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 01:43:12 AM BST",
-  "last_updated_iso": "2026-12-05T19:43:12.180Z",
+  "last_updated": "06 Dec 2026, 01:44:13 AM BST",
+  "last_updated_iso": "2026-12-05T19:44:13.480Z",
   "total_events": 251,
   "events": [
     {
@@ -222,6 +222,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -263,6 +270,13 @@
           "name": "Server - 5",
           "url": "https://tg1k1go3nhcjtgczdncjqgrhucmmcpf5gkce.100ycdn.com/live1.quickscoreboardz.com/live/channel8/playlist.m3u8?wsSecret=85e4b2b52aa3a5a069e0b6be7bc657ab&wsABSTime=1796499307&wsSession=f7c2d2bcd5c0d78f8ffe2a69-179645611691283&wsIPSercert=ee4b062b431a703cc1b82c9e291b7d8c&wsBindIP=2&wsserid=1168270624944920500",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -327,6 +341,13 @@
           "name": "Server - 4",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
