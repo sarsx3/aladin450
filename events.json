@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 01:51:12 AM BST",
-  "last_updated_iso": "2026-12-05T19:51:12.072Z",
+  "last_updated": "06 Dec 2026, 01:52:19 AM BST",
+  "last_updated_iso": "2026-12-05T19:52:19.251Z",
   "total_events": 251,
   "events": [
     {
@@ -397,6 +397,13 @@
         {
           "name": "Bein Sports - aq",
           "url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ8GHzeJIzYZUoWBKmzdFw&e=2094509894&scheme=https",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "beIN XTRA FHD",
+          "url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
