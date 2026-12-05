@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 02:12:13 AM BST",
-  "last_updated_iso": "2026-12-05T20:12:13.482Z",
+  "last_updated": "06 Dec 2026, 02:13:32 AM BST",
+  "last_updated_iso": "2026-12-05T20:13:32.099Z",
   "total_events": 250,
   "events": [
     {
@@ -709,6 +709,20 @@
           "name": "Tapmad - Aq",
           "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
           "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565656_gqzm.m3u8?auth_key=1796503880-0-0-3af2df40d18c9e7bdf3685d8fd04e052&token=b9a6a7b1e9c7c4eb&device=4&platform=rrty",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality 2",
+          "url": "https://live01-cn-ali.kdptepw.cn/live/92977782_tsc.m3u8",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
