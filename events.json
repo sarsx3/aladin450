@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 02:11:12 AM BST",
-  "last_updated_iso": "2026-12-05T20:11:12.508Z",
+  "last_updated": "06 Dec 2026, 02:12:13 AM BST",
+  "last_updated_iso": "2026-12-05T20:12:13.482Z",
   "total_events": 250,
   "events": [
     {
@@ -559,6 +559,20 @@
         {
           "name": "Server - 11",
           "url": "https://pull.niur.live/live/stream-9912143_lhd.m3u8?txSecret=e2fbccdca65a7b531a11e821e52148e5&txTime=6b14af26",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "HD QUALITY",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558605_gqzm.m3u8?auth_key=1796503880-0-0-a1d9eaba3d69a2a7809467d82d8f3a48&token=62afec4362fbf9d0&device=4&platform=rrty",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality 2",
+          "url": "https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
