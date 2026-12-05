@@ -1,37 +1,8 @@
 {
-  "last_updated": "05 Dec 2026, 08:19:11 PM BST",
-  "last_updated_iso": "2026-12-05T14:19:11.673Z",
-  "total_events": 291,
+  "last_updated": "05 Dec 2026, 08:20:22 PM BST",
+  "last_updated_iso": "2026-12-05T14:20:22.324Z",
+  "total_events": 290,
   "events": [
-    {
-      "id": "3546",
-      "date": "05/12/2026",
-      "time": "6:15 PM",
-      "league": "Football | Saudi League",
-      "team1": "Al Feiha",
-      "team2": "Al Fateh",
-      "logo1": "https://img.sofascore.com/api/v1/team/168094/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/56023/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "hd quality",
-          "url": "https://live1.quickscoreboardz.com/live/channel21.flv?wsSecret=c89b0dadba5184a082f2ee14c35d7cfd&wsABSTime=1796512754",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "low quality",
-          "url": "http://193.47.62.41/hls/KTTT.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
     {
       "id": "3506",
       "date": "05/12/2026",
@@ -970,7 +941,22 @@
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "hd quality",
+          "url": "https://live1.quickscoreboardz.com/live/channel60.flv?wsSecret=c1757105b466f2335afd2297567b42a4&wsABSTime=1796519961",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel60/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "low quality",
+          "url": "http://193.47.62.41/hls/Q555AAAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3507",
