@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 12:58:13 AM BST",
-  "last_updated_iso": "2026-12-05T18:58:13.623Z",
+  "last_updated": "06 Dec 2026, 12:59:22 AM BST",
+  "last_updated_iso": "2026-12-05T18:59:22.065Z",
   "total_events": 256,
   "events": [
     {
@@ -83,6 +83,13 @@
           "name": "hd quality",
           "url": "https://live01-cn-ali.kdptepw.cn/live/38399423_tsc.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sport tv 3",
+          "url": "https://dz5.bhalocast.pro:7059/hls/sptv3pt.m3u8?md5=bCQOkVHpNMuTR7RERnabdw&expires=1796501682&ch=sptv3pt&s=25713999581fb714c8934227ade88e22",
+          "referer": "https://playerdee.top/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
