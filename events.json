@@ -1,6 +1,6 @@
 {
-  "last_updated": "05 Dec 2026, 07:18:13 PM BST",
-  "last_updated_iso": "2026-12-05T13:18:13.126Z",
+  "last_updated": "05 Dec 2026, 07:19:12 PM BST",
+  "last_updated_iso": "2026-12-05T13:19:12.705Z",
   "total_events": 296,
   "events": [
     {
@@ -528,6 +528,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563729_gqzm.m3u8?auth_key=1796476583-0-0-6be9585887266a597bdffec83858853a&token=b0d23ac1e6f740e3&device=4&platform=rrty",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -582,6 +589,13 @@
         {
           "name": "fancode - (BD 720p)",
           "url": "https://bd-mc-flive.fancode.com/mumbai/4250021_english_hls_d4eabbc2a078349_1ta-di_h264/720p.m3u8?hdntl=Expires=1796561013~_GO=Generated~acl=/mumbai/4250021_english_hls_d4eabbc2a078349_1ta-di_h264/*~SessionID=1890000065807_fc-web_cc2aea39-fc68-47~Signature=AQRTCX6s2FHQCQdiCZtWci50mTdYnWow2Zvr7VQuGlxOu480w-BnRWrgYxP83_gTg9MsHwZvcdLE_vVnTMWyywWM3skM",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563720_gqzm.m3u8?auth_key=1796477392-0-0-3997fb353a779d5d1ca074b61d1a344e&token=cde9c524552784c4&device=4&platform=rrty",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
