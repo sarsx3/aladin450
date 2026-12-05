@@ -1,6 +1,6 @@
 {
-  "last_updated": "05 Dec 2026, 09:05:17 PM BST",
-  "last_updated_iso": "2026-12-05T15:05:17.632Z",
+  "last_updated": "05 Dec 2026, 09:06:14 PM BST",
+  "last_updated_iso": "2026-12-05T15:06:14.072Z",
   "total_events": 285,
   "events": [
     {
@@ -1184,6 +1184,13 @@
           "name": "Server - 3",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel12.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
