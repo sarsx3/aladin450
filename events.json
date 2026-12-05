@@ -1,80 +1,8 @@
 {
-  "last_updated": "05 Dec 2026, 07:32:13 PM BST",
-  "last_updated_iso": "2026-12-05T13:32:13.997Z",
-  "total_events": 296,
+  "last_updated": "05 Dec 2026, 07:33:13 PM BST",
+  "last_updated_iso": "2026-12-05T13:33:13.424Z",
+  "total_events": 294,
   "events": [
-    {
-      "id": "1",
-      "date": "05/12/2026",
-      "time": "5:30 PM",
-      "league": "Football | (FIFA International Friendly)",
-      "team1": "Bangladesh Woman",
-      "team2": "Singapore Woman",
-      "logo1": "https://img.sofascore.com/api/v1/team/187744/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/4738/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:54.png/v4/Competitions/light/570",
-      "isHot": false,
-      "visibility": "unpublic",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=7eb4f0786cf0bb1d40c7bc1d9a140d66&wsABSTime=1796502252",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "t sports hd",
-          "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
-      "id": "3536",
-      "date": "05/12/2026",
-      "time": "5:30 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Goa",
-      "team2": "Mumbai City",
-      "logo1": "https://img.sofascore.com/api/v1/team/174594/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/174600/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "sonyliv - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/v5breunnmj/out/v1/4754f79e69694f478310d1b7dec0364c/cenc.mpd?|drmScheme=clearkey&drmLicense=f539ce8d883c5300cc0dd4a424f2282c:b58213a232234085b125bbfd3599fe1f",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - alt",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/v5breunnmj/out/v1/4754f79e69694f478310d1b7dec0364c/cenc.mpd?|drmScheme=clearkey&drmLicense=f539ce8d883c5300cc0dd4a424f2282c:b58213a232234085b125bbfd3599fe1f",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "hd quality",
-          "url": "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=170819184e32aa02cce582bb18c0878c&wsABSTime=1796509282",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Low quality",
-          "url": "http://193.47.62.41/hls/fuuuaaaqqqqq.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
     {
       "id": "3533",
       "date": "05/12/2026",
