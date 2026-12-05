@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 01:00:31 AM BST",
-  "last_updated_iso": "2026-12-05T19:00:31.689Z",
+  "last_updated": "06 Dec 2026, 01:01:12 AM BST",
+  "last_updated_iso": "2026-12-05T19:01:12.582Z",
   "total_events": 256,
   "events": [
     {
@@ -324,6 +324,13 @@
           "name": "Tapmad - Aq",
           "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
           "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "laliga tv hd",
+          "url": "https://dz5.bhalocast.pro:7059/hls/loligaboo.m3u8?md5=1RNlbLAwzxmJc2D_oGBHqw&expires=1796501886&ch=loligaboo&s=7d1618137616419259b4161ea10c78d5",
+          "referer": "https://playerdee.top/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
