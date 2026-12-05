@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 01:02:14 AM BST",
-  "last_updated_iso": "2026-12-05T19:02:14.050Z",
+  "last_updated": "06 Dec 2026, 01:03:12 AM BST",
+  "last_updated_iso": "2026-12-05T19:03:12.766Z",
   "total_events": 255,
   "events": [
     {
@@ -83,6 +83,13 @@
           "name": "SKY SPORTS EPL FHD",
           "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sky sports hd",
+          "url": "https://dz5.bhalocast.pro:7059/hls/dadoskypormi.m3u8?md5=OojPCJ9ovZsUYD82z12PlQ&expires=1796502071&ch=dadoskypormi&s=f0f9eb5173edc875df1270c0f7eca2f0",
+          "referer": "https://playerdee.top/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
