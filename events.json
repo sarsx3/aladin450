@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 05:23:12 PM BST",
-  "last_updated_iso": "2026-12-06T11:23:12.436Z",
+  "last_updated": "06 Dec 2026, 05:24:18 PM BST",
+  "last_updated_iso": "2026-12-06T11:24:18.333Z",
   "total_events": 237,
   "events": [
     {
@@ -137,7 +137,36 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/anioo6lies/out/v1/d23158554ea34a1e819c9aaf0257989d/cenc.mpd?|drmScheme=clearkey&drmLicense=b5642db06684d63312549575a1cf5b3b:afa30d2c0ddb2603c6bd3be9669667b2",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/anioo6lies/out/v1/d23158554ea34a1e819c9aaf0257989d/cenc.mpd?|drmScheme=clearkey&drmLicense=b5642db06684d63312549575a1cf5b3b:afa30d2c0ddb2603c6bd3be9669667b2",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=f0ef3ed6192807970ee2316c9fc8495a&wsABSTime=1796595738",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "LOW QUALITY",
+          "url": "http://193.47.62.50/hls/FTTTTAAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3582",
