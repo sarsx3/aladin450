@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 08:23:14 PM BST",
-  "last_updated_iso": "2026-12-06T14:23:14.319Z",
+  "last_updated": "06 Dec 2026, 08:24:14 PM BST",
+  "last_updated_iso": "2026-12-06T14:24:14.948Z",
   "total_events": 231,
   "events": [
     {
@@ -519,6 +519,20 @@
         {
           "name": "Server - 8",
           "url": "https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796562850-0-0-6996451b8d32a1c6c6b3a181dd75d3a2",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558611_gqzm.m3u8?auth_key=1796568882-0-0-a04d698df17b9350c1bf3eb98ba4bfce&token=ddabc5ca14ba1e13&device=4&platform=rrty",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality 2",
+          "url": "https://live01-cn-ali.kdptepw.cn/live/03881356_tsc.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
