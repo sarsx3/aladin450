@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 07:44:14 PM BST",
-  "last_updated_iso": "2026-12-06T13:44:14.444Z",
+  "last_updated": "06 Dec 2026, 07:45:25 PM BST",
+  "last_updated_iso": "2026-12-06T13:45:25.164Z",
   "total_events": 233,
   "events": [
     {
@@ -694,7 +694,29 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/quyzkcp6nx/out/v1/0c42c879525c4693b48b0ffce5e6a9dc/cenc.mpd?|drmScheme=clearkey&drmLicense=70943d878e753e932514dd6dfc3ab558:621fa2b1b5e4a9c9ea7c8d0bbe9a1fbe",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/quyzkcp6nx/out/v1/0c42c879525c4693b48b0ffce5e6a9dc/cenc.mpd?|drmScheme=clearkey&drmLicense=70943d878e753e932514dd6dfc3ab558:621fa2b1b5e4a9c9ea7c8d0bbe9a1fbe",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "low quality",
+          "url": "http://193.47.62.55/hls/JJJJAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3583",
