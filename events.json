@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 07:27:15 PM BST",
-  "last_updated_iso": "2026-12-06T13:27:15.279Z",
+  "last_updated": "06 Dec 2026, 07:28:22 PM BST",
+  "last_updated_iso": "2026-12-06T13:28:22.482Z",
   "total_events": 236,
   "events": [
     {
@@ -730,7 +730,64 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=e639728c3ab36bad66f11b8189beb3cb&wsABSTime=1796602859",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796559664-0-0-116346851b240ed7aee10b0144cf28b5",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel4.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-15.flv?auth_key=3000001796559666-0-0-fcc6edf3644fd11f6795606ba4ca2d8c",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1796562790-0-0-44bc642086d48804c10d09540ea63a29",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 6",
+          "url": "https://pull.niues.live/live/stream-622240_lhd.m3u8?auth_key=1796562730-0-0-77b7b0b82a5175974371af2c21b46d04",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 7",
+          "url": "https://tg1l1go3nhcjtgczdncjqgrhugmmcpf5gkce.100ycdn.com/live1.quickscoreboardz.com/live/channel15/playlist.m3u8?wsSecret=bf2789539099ae743f4b3349de4fabca&wsABSTime=1796566890&wsSession=a6446acd4793f1f358784b6a-179652369866341&wsIPSercert=72bf9efbec5e373b11df005fc64068a7&wsBindIP=2&wsserid=1168178972992656721",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 8",
+          "url": "https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796562850-0-0-6996451b8d32a1c6c6b3a181dd75d3a2",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3571",
