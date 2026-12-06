@@ -1,7 +1,7 @@
 {
-  "last_updated": "07 Dec 2026, 12:01:12 AM BST",
-  "last_updated_iso": "2026-12-06T18:01:12.918Z",
-  "total_events": 211,
+  "last_updated": "07 Dec 2026, 12:02:15 AM BST",
+  "last_updated_iso": "2026-12-06T18:02:15.401Z",
+  "total_events": 210,
   "events": [
     {
       "id": "3610",
@@ -48,35 +48,6 @@
           "name": "willow - alt",
           "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wu46ey9qnz/out/v1/85559f0b8cf54ecfb70c2eba6deca944/cenc.mpd?|drmScheme=clearkey&drmLicense=f572e0a61cc9390f4ba8a8f734a5a0ec:e542014579843f2f24689c77631278a8",
           "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
-      "id": "3607",
-      "date": "06/12/2026",
-      "time": "10:00 PM",
-      "league": "Football | Super Lig",
-      "team1": "Trabzonspor",
-      "team2": "Corum FK",
-      "logo1": "https://img.sofascore.com/api/v1/team/3051/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/77629/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:12.png/v4/Competitions/light/78",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-14.flv?auth_key=3000001796570704-0-0-e1a15eae59a00fb7f736d5429a8e4ce9",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
