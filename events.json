@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 06:31:14 PM BST",
-  "last_updated_iso": "2026-12-06T12:31:14.076Z",
+  "last_updated": "06 Dec 2026, 06:32:13 PM BST",
+  "last_updated_iso": "2026-12-06T12:32:13.300Z",
   "total_events": 237,
   "events": [
     {
@@ -255,6 +255,13 @@
           "name": "low quality",
           "url": "http://193.47.62.50/hls/FTTTTAAAAA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd?|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
