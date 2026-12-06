@@ -1,58 +1,8 @@
 {
-  "last_updated": "06 Dec 2026, 08:17:16 PM BST",
-  "last_updated_iso": "2026-12-06T14:17:16.261Z",
-  "total_events": 232,
+  "last_updated": "06 Dec 2026, 08:18:19 PM BST",
+  "last_updated_iso": "2026-12-06T14:18:19.419Z",
+  "total_events": 231,
   "events": [
-    {
-      "id": "3566",
-      "date": "06/12/2026",
-      "time": "6:00 PM",
-      "league": "Football | Championship",
-      "team1": "Burnley",
-      "team2": "Preston",
-      "logo1": "https://img.sofascore.com/api/v1/team/6/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/21/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:1.png/v2/Competitions/light/1",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796556013-0-0-4de91560664b7ba5ed5f8d795f4f3cbc",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.55/hls/G555AAAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "fancode - (BD 1080p)",
-          "url": "https://bd-mc-flive.fancode.com/mumbai/4250023_english_hls_07a9f2b0cb59722_1ta-di_h264/1080p.m3u8?hdntl=Expires=1796644488~_GO=Generated~acl=/mumbai/4250023_english_hls_07a9f2b0cb59722_1ta-di_h264/*~SessionID=1890000065807_fc-web_fcb9faae-5e11-49~Signature=AQRTCX4DqSEpyz8ayM5xCu-ZBGcEh9h8rtcfzl2W2b4i3K6uQm67Qm5HcVxNRqOm1ZQPV68X4BaO3jZJr9_e8E26d9MD",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "fancode - (BD 720p)",
-          "url": "https://bd-mc-flive.fancode.com/mumbai/4250023_english_hls_07a9f2b0cb59722_1ta-di_h264/720p.m3u8?hdntl=Expires=1796644488~_GO=Generated~acl=/mumbai/4250023_english_hls_07a9f2b0cb59722_1ta-di_h264/*~SessionID=1890000065807_fc-web_fcb9faae-5e11-49~Signature=AQRTCX4DqSEpyz8ayM5xCu-ZBGcEh9h8rtcfzl2W2b4i3K6uQm67Qm5HcVxNRqOm1ZQPV68X4BaO3jZJr9_e8E26d9MD",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
     {
       "id": "3576",
       "date": "06/12/2026",
