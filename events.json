@@ -1,6 +1,6 @@
 {
-  "last_updated": "06 Dec 2026, 09:10:20 PM BST",
-  "last_updated_iso": "2026-12-06T15:10:20.353Z",
+  "last_updated": "06 Dec 2026, 09:11:14 PM BST",
+  "last_updated_iso": "2026-12-06T15:11:14.778Z",
   "total_events": 224,
   "events": [
     {
@@ -461,6 +461,13 @@
           "name": "Server - 7",
           "url": "http://193.47.62.55/hls/D111AQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "CAZE TV FHD",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd?|drmScheme=clearkey&drmLicense=ac7abaa9c9481aacfbdac64fc3ec3312:c0c504a2ed2e70b879a650b8770a38c6",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
