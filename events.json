@@ -1,7 +1,7 @@
 {
-  "last_updated": "07 Dec 2026, 03:25:24 AM BST",
-  "last_updated_iso": "2026-12-06T21:25:24.627Z",
-  "total_events": 199,
+  "last_updated": "07 Dec 2026, 03:26:13 AM BST",
+  "last_updated_iso": "2026-12-06T21:26:13.367Z",
+  "total_events": 197,
   "events": [
     {
       "id": "3617",
@@ -344,34 +344,6 @@
           "drm": ""
         }
       ]
-    },
-    {
-      "id": "3611",
-      "date": "07/12/2026",
-      "time": "4:00 AM",
-      "league": "Football | Liga Profesional (Argentina)",
-      "team1": "River",
-      "team2": "Independiente",
-      "logo1": "https://img.sofascore.com/api/v1/team/3211/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3209/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
-    },
-    {
-      "id": "3561",
-      "date": "07/12/2026",
-      "time": "7:00 AM",
-      "league": "Football | Liga Profesional (Argentina)",
-      "team1": "Rosario Central",
-      "team2": "Boca Juniors",
-      "logo1": "https://img.sofascore.com/api/v1/team/3217/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3202/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
     },
     {
       "id": "3612",
