@@ -1,6 +1,6 @@
 {
-  "last_updated": "08 Dec 2026, 02:01:19 AM BST",
-  "last_updated_iso": "2026-12-07T20:01:19.316Z",
+  "last_updated": "08 Dec 2026, 02:02:17 AM BST",
+  "last_updated_iso": "2026-12-07T20:02:17.585Z",
   "total_events": 304,
   "events": [
     {
@@ -4578,7 +4578,7 @@
       "id": "3946",
       "date": "10/12/2026",
       "time": "8:00 PM",
-      "league": "Football | U17 World Championship - Semi Finals",
+      "league": "Football | U17 World Championship",
       "team1": "Spain U17",
       "team2": "Senegal U17",
       "logo1": "https://img.sofascore.com/api/v1/team/4698/image",
@@ -4592,7 +4592,7 @@
       "id": "3947",
       "date": "10/12/2026",
       "time": "11:00 PM",
-      "league": "Football | U17 World Championship - Semi Finals",
+      "league": "Football | U17 World Championship",
       "team1": "France U17",
       "team2": "Italy U17",
       "logo1": "https://img.sofascore.com/api/v1/team/4481/image",
