@@ -1,6 +1,6 @@
 {
-  "last_updated": "07 Dec 2026, 10:00:39 PM BST",
-  "last_updated_iso": "2026-12-07T16:00:39.325Z",
+  "last_updated": "07 Dec 2026, 10:01:17 PM BST",
+  "last_updated_iso": "2026-12-07T16:01:17.597Z",
   "total_events": 265,
   "events": [
     {
@@ -326,6 +326,13 @@
           "name": "Server - 5",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
