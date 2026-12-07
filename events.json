@@ -1,6 +1,6 @@
 {
-  "last_updated": "07 Dec 2026, 10:23:12 PM BST",
-  "last_updated_iso": "2026-12-07T16:23:12.971Z",
+  "last_updated": "07 Dec 2026, 10:24:15 PM BST",
+  "last_updated_iso": "2026-12-07T16:24:15.266Z",
   "total_events": 265,
   "events": [
     {
@@ -24,7 +24,7 @@
           "drm": ""
         },
         {
-          "name": "EUROSPORT - AQ",
+          "name": "EUROSPORT - AQ • PrioFy TV",
           "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd?|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
