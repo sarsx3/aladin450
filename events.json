@@ -1,6 +1,6 @@
 {
-  "last_updated": "07 Dec 2026, 05:45:33 PM BST",
-  "last_updated_iso": "2026-12-07T11:45:33.258Z",
+  "last_updated": "07 Dec 2026, 05:46:16 PM BST",
+  "last_updated_iso": "2026-12-07T11:46:16.985Z",
   "total_events": 268,
   "events": [
     {
@@ -47,6 +47,13 @@
         {
           "name": "T SPORTS HD",
           "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Cricbuzz hd",
+          "url": "https://001.cdnplayer.eu/live/csstream5/chunklist.m3u8?vidictid=207942505621&id=1005&pk=a7ab797461ccef1b3d4164817d89934e584fd150aa9396ccceb425db2e4b2d3a0e09913c964f4a41c4456865cbf02666aba20dd2a1b455134628d2024d36faa0",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
