@@ -1,6 +1,6 @@
 {
-  "last_updated": "08 Dec 2026, 09:07:14 PM BST",
-  "last_updated_iso": "2026-12-08T15:07:14.652Z",
+  "last_updated": "08 Dec 2026, 09:08:19 PM BST",
+  "last_updated_iso": "2026-12-08T15:08:19.595Z",
   "total_events": 310,
   "events": [
     {
@@ -121,7 +121,15 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/7/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "CBS SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd?|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3631",
