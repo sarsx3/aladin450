@@ -1,6 +1,6 @@
 {
-  "last_updated": "08 Dec 2026, 04:04:15 PM BST",
-  "last_updated_iso": "2026-12-08T10:04:15.346Z",
+  "last_updated": "08 Dec 2026, 04:05:18 PM BST",
+  "last_updated_iso": "2026-12-08T10:05:18.565Z",
   "total_events": 316,
   "events": [
     {
@@ -4240,7 +4240,22 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
       "isHot": false,
       "visibility": "unpublic",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel19.flv?wsSecret=2e19f8feb41da83f9d935b3b4e06cc15&wsABSTime=1796765149",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel19/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3951",
