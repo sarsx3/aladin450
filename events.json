@@ -1,6 +1,6 @@
 {
-  "last_updated": "08 Dec 2026, 08:43:12 PM BST",
-  "last_updated_iso": "2026-12-08T14:43:12.946Z",
+  "last_updated": "08 Dec 2026, 08:44:17 PM BST",
+  "last_updated_iso": "2026-12-08T14:44:17.300Z",
   "total_events": 312,
   "events": [
     {
@@ -4403,7 +4403,29 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
       "isHot": false,
       "visibility": "unpublic",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796739626-0-0-3355b8e39e228893962bd918dcc4f059",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3957",
