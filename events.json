@@ -1,6 +1,6 @@
 {
-  "last_updated": "09 Dec 2026, 02:51:12 AM BST",
-  "last_updated_iso": "2026-12-08T20:51:12.561Z",
+  "last_updated": "09 Dec 2026, 02:52:14 AM BST",
+  "last_updated_iso": "2026-12-08T20:52:14.866Z",
   "total_events": 302,
   "events": [
     {
@@ -449,6 +449,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "VIX Español FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ziihltgork/out/v1/dd4c2935bbd1458e96fea050cffb6de3/cenc.mpd?|drmScheme=clearkey&drmLicense=0b39583542a0f4a1a83768664b323307:84f805944d77cc9c599725657c99db3f",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -580,6 +587,13 @@
         {
           "name": "DAZN DE FHD",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eaalqwzavi/out/v1/37a55a1c4bab42879a70ae14a253fc6c/cenc.mpd?|drmScheme=clearkey&drmLicense=3b5c8eb29ed911c1283ce4b7460e2f8a:b7e8fe03e27c547fb7ab20886425429d",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "VIX Español FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ghqjejirs6/out/v1/5edd423d949e412c98bf34042cb95d4e/cenc.mpd?|drmScheme=clearkey&drmLicense=26215d5b2620191124b261cae571f131:9d6f2f355542506bf3036dac41efd884",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
