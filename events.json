@@ -1,6 +1,6 @@
 {
-  "last_updated": "08 Dec 2026, 10:16:15 PM BST",
-  "last_updated_iso": "2026-12-08T16:16:15.991Z",
+  "last_updated": "08 Dec 2026, 10:17:26 PM BST",
+  "last_updated_iso": "2026-12-08T16:17:26.501Z",
   "total_events": 309,
   "events": [
     {
@@ -297,6 +297,13 @@
           "name": "Tapmad - Aq",
           "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
           "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.41/hls/NCCCA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
