@@ -1,6 +1,6 @@
 {
-  "last_updated": "09 Dec 2026, 02:09:13 AM BST",
-  "last_updated_iso": "2026-12-08T20:09:13.463Z",
+  "last_updated": "09 Dec 2026, 02:10:33 AM BST",
+  "last_updated_iso": "2026-12-08T20:10:33.200Z",
   "total_events": 303,
   "events": [
     {
@@ -506,6 +506,13 @@
           "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "DAZN DE FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vfiiarboyn/out/v1/4bdf98f41b064defb23944d37fae6ea6/cenc.mpd?|drmScheme=clearkey&drmLicense=223eefca593ea75194f8467cf5422a43:092a1bb381d725a59111b390ce9644bc",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -992,6 +999,13 @@
           "name": "sonyliv - alt",
           "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc.mpd?|drmScheme=clearkey&drmLicense=516a3fbff87c160195aefa6bd93ca824:2c3757b97b1a2321cf4a2b4e48b083d9",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
