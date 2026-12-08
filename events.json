@@ -1,6 +1,6 @@
 {
-  "last_updated": "09 Dec 2026, 03:45:21 AM BST",
-  "last_updated_iso": "2026-12-08T21:45:21.770Z",
+  "last_updated": "09 Dec 2026, 03:46:14 AM BST",
+  "last_updated_iso": "2026-12-08T21:46:14.974Z",
   "total_events": 302,
   "events": [
     {
@@ -1168,6 +1168,20 @@
         {
           "name": "SKY CRICKET - AQ",
           "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "ptv sports - aq",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "ptv sports hd",
+          "url": "http://103.16.24.4:8083/4.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
