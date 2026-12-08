@@ -1,6 +1,6 @@
 {
-  "last_updated": "08 Dec 2026, 05:41:12 PM BST",
-  "last_updated_iso": "2026-12-08T11:41:12.476Z",
+  "last_updated": "08 Dec 2026, 05:42:18 PM BST",
+  "last_updated_iso": "2026-12-08T11:42:18.604Z",
   "total_events": 316,
   "events": [
     {
@@ -3036,8 +3036,8 @@
       "league": "Cricket | DP World Women's U19 Asia Cup",
       "team1": "Indonesia Women U19",
       "team2": "Thailand Women U19",
-      "logo1": "",
-      "logo2": "",
+      "logo1": "https://img.sofascore.com/api/v1/team/4829/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4730/image",
       "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
       "isHot": false,
       "visibility": "public",
@@ -3061,7 +3061,7 @@
       "id": "3868",
       "date": "13/12/2026",
       "time": "2:30 PM",
-      "league": "Cricket | ODI",
+      "league": "Cricket | ICC ODI Championship",
       "team1": "India",
       "team2": "Sri Lanka",
       "logo1": "https://img.sofascore.com/api/v1/team/187765/image",
