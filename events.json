@@ -1,12 +1,12 @@
 {
-  "last_updated": "08 Dec 2026, 08:41:19 AM BST",
-  "last_updated_iso": "2026-12-08T02:41:19.391Z",
+  "last_updated": "08 Dec 2026, 08:42:23 AM BST",
+  "last_updated_iso": "2026-12-08T02:42:23.543Z",
   "total_events": 298,
   "events": [
     {
       "id": "3643",
       "date": "08/12/2026",
-      "time": "8:30 PM",
+      "time": "8:30 AM ",
       "league": "Cricket | ILT20 2026",
       "team1": "Dubai Capitals",
       "team2": "Sharjah Warriorz",
@@ -15,7 +15,15 @@
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server 1",
+          "url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8",
+          "referer": "",
+          "userAgent": "",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3635",
