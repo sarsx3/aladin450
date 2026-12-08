@@ -1,6 +1,6 @@
 {
-  "last_updated": "08 Dec 2026, 07:08:22 PM BST",
-  "last_updated_iso": "2026-12-08T13:08:22.512Z",
+  "last_updated": "08 Dec 2026, 07:09:11 PM BST",
+  "last_updated_iso": "2026-12-08T13:09:11.863Z",
   "total_events": 312,
   "events": [
     {
@@ -4177,7 +4177,7 @@
           "drm": ""
         },
         {
-          "name": "Server - 3",
+          "name": "Server - 6",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel9.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
@@ -4187,6 +4187,13 @@
           "name": "Server - 4",
           "url": "http://193.47.62.55/hls/GTGTGTAAA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://pull.niues.live/live/stream-9912143_lhd.m3u8?auth_key=1796736250-0-0-caa83e199eb7ff79a5d4f29f6e4372c2",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -4222,6 +4229,20 @@
         {
           "name": "Server - 3",
           "url": "https://live1920.myloventransitcdn.com/livecdn/channel-9.m3u8?auth_key=3000001796706847-0-0-1ce315cc8f8a0f72721661bb75fefcea",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1796735950-0-0-ec04600a112b578cfe1a97d9c0e1a3fe",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel9.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
