@@ -1,7 +1,7 @@
 {
-  "last_updated": "08 Dec 2026, 09:32:19 PM BST",
-  "last_updated_iso": "2026-12-08T15:32:19.927Z",
-  "total_events": 310,
+  "last_updated": "08 Dec 2026, 09:33:15 PM BST",
+  "last_updated_iso": "2026-12-08T15:33:15.284Z",
+  "total_events": 311,
   "events": [
     {
       "id": "3643",
@@ -389,6 +389,20 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
       "isHot": false,
       "visibility": "public",
+      "streams": []
+    },
+    {
+      "id": "1",
+      "date": "09/12/2026",
+      "time": "2:00 PM",
+      "league": "Cricket | Test International, Women",
+      "team1": "South Africa Women",
+      "team2": "India Women",
+      "logo1": "https://img.sofascore.com/api/v1/team/213118/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/213119/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image",
+      "isHot": false,
+      "visibility": "unpublic",
       "streams": []
     },
     {
@@ -4324,6 +4338,20 @@
           "name": "hd quality",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?",
           "referer": "https://xlz.domainkqt.cc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd?|drmScheme=clearkey&drmLicense=f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd?|drmScheme=clearkey&drmLicense=f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
