@@ -1,6 +1,6 @@
 {
-  "last_updated": "09 Dec 2026, 11:12:15 PM BST",
-  "last_updated_iso": "2026-12-09T17:12:15.266Z",
+  "last_updated": "09 Dec 2026, 11:13:17 PM BST",
+  "last_updated_iso": "2026-12-09T17:13:17.811Z",
   "total_events": 367,
   "events": [
     {
@@ -340,6 +340,13 @@
           "name": "Server - 2",
           "url": "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796829867-0-0-e5e7c1160fb70868fd000757c145a49d",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "TUDN MEXICO FHD",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd?|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
