@@ -1,6 +1,6 @@
 {
-  "last_updated": "10 Dec 2026, 02:15:27 AM BST",
-  "last_updated_iso": "2026-12-09T20:15:27.858Z",
+  "last_updated": "10 Dec 2026, 02:16:14 AM BST",
+  "last_updated_iso": "2026-12-09T20:16:14.107Z",
   "total_events": 359,
   "events": [
     {
@@ -841,6 +841,20 @@
         {
           "name": "Server - 4",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel3.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/da2zctrxqh/out/v1/a61913634c80436e84952fa78ad4ee68/cenc.mpd?|drmScheme=clearkey&drmLicense=35272eb752d570f37fb2787d2e738fae:f9438ecb469228829b676c0c385eb8b6",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd?|drmScheme=clearkey&drmLicense=78f4521b9e22afb3c7523391937097e2:8ad1676e75bc9c1cbabae3595432131c",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
