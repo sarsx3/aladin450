@@ -1,6 +1,6 @@
 {
-  "last_updated": "10 Dec 2026, 02:42:24 AM BST",
-  "last_updated_iso": "2026-12-09T20:42:24.523Z",
+  "last_updated": "10 Dec 2026, 02:43:21 AM BST",
+  "last_updated_iso": "2026-12-09T20:43:21.727Z",
   "total_events": 359,
   "events": [
     {
@@ -255,6 +255,20 @@
           "name": "Tapmad - (bd)",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
           "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yq36xyfnif/out/v1/17b8211ba88b42e5811af71d511e0bfb/cenc.mpd?|drmScheme=clearkey&drmLicense=b542c512f57d41fb47a245f706384d90:bc6b359281102aab767de9118618d25a",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd?|drmScheme=clearkey&drmLicense=72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
