@@ -1,6 +1,6 @@
 {
-  "last_updated": "10 Dec 2026, 01:41:12 AM BST",
-  "last_updated_iso": "2026-12-09T19:41:12.872Z",
+  "last_updated": "10 Dec 2026, 01:42:27 AM BST",
+  "last_updated_iso": "2026-12-09T19:42:27.172Z",
   "total_events": 361,
   "events": [
     {
@@ -717,6 +717,27 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd?|drmScheme=clearkey&drmLicense=1e9e5cbb2ec94b0583c9a9a93c0f1386:b6ebb4ba6439050dd1667164f5f048b8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd?|drmScheme=clearkey&drmLicense=1e9e5cbb2ec94b0583c9a9a93c0f1386:b6ebb4ba6439050dd1667164f5f048b8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -802,6 +823,27 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd?|drmScheme=clearkey&drmLicense=1de5e5852be6f4d1b6ee99fb1c45d424:25ff5c234e054f38de004913a4795c06",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd?|drmScheme=clearkey&drmLicense=1de5e5852be6f4d1b6ee99fb1c45d424:25ff5c234e054f38de004913a4795c06",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -850,6 +892,27 @@
           "name": "Server - 5",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel23.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd?|drmScheme=clearkey&drmLicense=4a9a512d01e43a600b987f7dc589ee65:56948107ffeb2f5e83911fab300a1309",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd?|drmScheme=clearkey&drmLicense=4a9a512d01e43a600b987f7dc589ee65:56948107ffeb2f5e83911fab300a1309",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - bd",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
