@@ -1,7 +1,7 @@
 {
-  "last_updated": "10 Dec 2026, 06:50:23 PM BST",
-  "last_updated_iso": "2026-12-10T12:50:23.959Z",
-  "total_events": 403,
+  "last_updated": "10 Dec 2026, 06:51:15 PM BST",
+  "last_updated_iso": "2026-12-10T12:51:15.801Z",
+  "total_events": 402,
   "events": [
     {
       "id": "1",
@@ -797,20 +797,6 @@
           "drm": ""
         }
       ]
-    },
-    {
-      "id": "3747",
-      "date": "11/12/2026",
-      "time": "8:20 AM",
-      "league": "Cricket | Trans-Tasman Trophy",
-      "team1": "Australia",
-      "team2": "New Zealand",
-      "logo1": "https://img.sofascore.com/api/v1/team/187746/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187755/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
     },
     {
       "id": "3748",
