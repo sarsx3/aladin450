@@ -1,6 +1,6 @@
 {
-  "last_updated": "10 Dec 2026, 11:40:24 PM BST",
-  "last_updated_iso": "2026-12-10T17:40:24.174Z",
+  "last_updated": "10 Dec 2026, 11:41:16 PM BST",
+  "last_updated_iso": "2026-12-10T17:41:16.042Z",
   "total_events": 396,
   "events": [
     {
@@ -293,6 +293,20 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://a40live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqh7BhprGuH7A2Zha2FtYWkCeChmaWQ6MDFhMjYxMDItYmY1Ni03NjQxLWJiOTYtZjM1YTBiODI5OGViGQE4oQWhAnghL3BsYXliYWNrL20va2hvOXVoa3JhMy9raG85dWhrcmEzWCA_CYDevBo9MwWJRrCngJg4ovmSuJZB-mzRBABvT5hz5A/lhr-nitro/playback/m/kho9uhkra3/kho9uhkra3/cenc.mpd?|drmScheme=clearkey&drmLicense=b87044a916b8c6a58903b2204beaf2cd:268a42f9cdecde256465f919044c66b9",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -350,6 +364,20 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://ABKWPI7AAAAAAAAMEPXWLN7KS2EHI.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqidBhprGuIdA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTQzNTAtNzNkNy04MjViLWQ1NzE2ZDMxNmIwNRkBOKEFoQJ4IS9wbGF5YmFjay9tL3R1cmF3b3l1Y3AvdHVyYXdveXVjcFggcrB7BqVKTvsS3qz7H0PSZsmJdld5N0iaTglQR_w6BTI/lhr-nitro/playback/m/turawoyucp/turawoyucp/cenc.mpd?|drmScheme=clearkey&drmLicense=8f85c25933fe21ca96bd0ca464322b55:4b34c13424fbb67d5d555a3a3aaaa623",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -391,6 +419,20 @@
           "name": "Server - 4",
           "url": "http://193.47.62.44/hls/GIIIAAAQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqi8BhprGuI8A2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtYmI1Ni03MzcxLTg3MWMtYTdlNTAzMTRhOTdhGQE4oQWhAnghL3BsYXliYWNrL20vc2JjdHdkZ2dxZC9zYmN0d2RnZ3FkWCAl9g1YsqiKJwKtmD-DH0sF3uxHcilNAod8DlUFoQjY_w/fra-nitro/playback/m/sbctwdggqd/sbctwdggqd/cenc.mpd?|drmScheme=clearkey&drmLicense=69a6a871717c5f65e2d3cddd415d3ef9:6c305e7daf3c67c0da3c681d1ccc6f60",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - bd",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -448,6 +490,20 @@
           "name": "Server - 6",
           "url": "http://193.47.62.59/hls/LFFAAF.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://a37live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqh_BhprGuH_A2Zha2FtYWkCeChmaWQ6MDFhMjYxMDItY2YwOS03Nzk3LWJmMDItMDhkYmZjNTBiYzRkGQE4oQWhAnghL3BsYXliYWNrL20venZjanZjeGV3ci96dmNqdmN4ZXdyWCA-8k7VcklCCjkObH8XJQQVX31RowUjZDMKy6YsiKY_nw/fra-nitro/playback/m/zvcjvcxewr/zvcjvcxewr/cenc.mpd?|drmScheme=clearkey&drmLicense=12418be9de0ac666be488f79a7de55c2:628c1abea25b265ac4ae6af7cd422d9a",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
