@@ -1,58 +1,8 @@
 {
-  "last_updated": "10 Dec 2026, 09:57:17 PM BST",
-  "last_updated_iso": "2026-12-10T15:57:17.918Z",
+  "last_updated": "10 Dec 2026, 09:58:16 PM BST",
+  "last_updated_iso": "2026-12-10T15:58:16.322Z",
   "total_events": 399,
   "events": [
-    {
-      "id": "1",
-      "date": "10/12/2026",
-      "time": "2:00 PM",
-      "league": "Cricket | Test International, Women",
-      "team1": "South Africa Women",
-      "team2": "India Women",
-      "logo1": "https://img.sofascore.com/api/v1/team/213118/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/213119/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
-        },
-        {
-          "name": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
-        },
-        {
-          "name": "SKY CRICKET - aq",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd?|drmScheme=clearkey&drmLicense=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
-        },
-        {
-          "name": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd?|drmScheme=clearkey&drmLicense=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
-        }
-      ]
-    },
     {
       "id": "3704",
       "date": "10/12/2026",
@@ -318,6 +268,13 @@
         {
           "name": "T SPORTS HD",
           "url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "cricbuzz hd",
+          "url": "https://003.cdnplayer.eu/live/csstream2/chunklist.m3u8?vidictid=207971648465&id=1002&pk=a7ab797461ccef1b3d4164817d89934e584fd150aa9396ccceb425db2e4b2d3ae28078293263507179f7bfeb5c1f0144068cd6d82cc9dc795d457bea564a984e",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
@@ -925,6 +882,56 @@
           "referer": "",
           "userAgent": "",
           "drm": ""
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "date": "11/12/2026",
+      "time": "2:00 PM",
+      "league": "Cricket | Test International, Women",
+      "team1": "South Africa Women",
+      "team2": "India Women",
+      "logo1": "https://img.sofascore.com/api/v1/team/213118/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/213119/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
+        },
+        {
+          "name": "SKY CRICKET - aq",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd?|drmScheme=clearkey&drmLicense=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd?|drmScheme=clearkey&drmLicense=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
         }
       ]
     },
