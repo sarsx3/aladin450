@@ -1,6 +1,6 @@
 {
-  "last_updated": "11 Dec 2026, 02:23:24 AM BST",
-  "last_updated_iso": "2026-12-10T20:23:24.050Z",
+  "last_updated": "11 Dec 2026, 02:24:15 AM BST",
+  "last_updated_iso": "2026-12-10T20:24:15.771Z",
   "total_events": 374,
   "events": [
     {
@@ -308,6 +308,20 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/jfgray7cak/out/v1/6c6534c9140f4f9a9cd3c36fac970782/cenc.mpd?|drmScheme=clearkey&drmLicense=ddcf37e167bbe57984e610bbc2be13b8:9accfe2414a0eca85e40d79d30fe4e25",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/jfgray7cak/out/v1/6c6534c9140f4f9a9cd3c36fac970782/cenc.mpd?|drmScheme=clearkey&drmLicense=ddcf37e167bbe57984e610bbc2be13b8:9accfe2414a0eca85e40d79d30fe4e25",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -349,6 +363,13 @@
           "name": "Server - 3",
           "url": "http://193.47.62.59/hls/YKKKAAA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://a114live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvfBhprGwVfA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtZmU1Mi03NjcxLTg5YzMtNzY5Njc5ODFlZTlmGQE4oQWhAnghL3BsYXliYWNrL20vdDc0cDBxZGZpeC90NzRwMHFkZml4WCCODQI3xLtVuiRUx4X-I1zTLZ5M9EVFYSKdxBxN0iKD2A/fra-nitro/playback/m/t74p0qdfix/t74p0qdfix/cenc.mpd?|drmScheme=clearkey&drmLicense=4924a1a8892a29647e2e2fe70711fed0:0795b98b83683a9e329f7ff695bf39f1",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
