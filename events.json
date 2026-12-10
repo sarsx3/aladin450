@@ -1,6 +1,6 @@
 {
-  "last_updated": "11 Dec 2026, 02:21:17 AM BST",
-  "last_updated_iso": "2026-12-10T20:21:17.059Z",
+  "last_updated": "11 Dec 2026, 02:22:15 AM BST",
+  "last_updated_iso": "2026-12-10T20:22:15.596Z",
   "total_events": 374,
   "events": [
     {
@@ -179,6 +179,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvHBhprGwVHA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYTA5Yi03MTc1LWI3NTMtZjI3NjFjYjE0YjM5GQE4oQWhAnghL3BsYXliYWNrL20vbHl1eTZldG12dy9seXV5NmV0bXZ3WCCIg7mkK03LeStOf-wdL-GAUDHY9xPYdyNNiiEACwsCWA/lhr-nitro/playback/m/lyuy6etmvw/lyuy6etmvw/cenc.mpd?|drmScheme=clearkey&drmLicense=dff466eb42519120a87f5ca1d8a2b2d1:c786648cf05e9506f4ec5ced5049a926",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -206,6 +213,13 @@
           "name": "Server - 2",
           "url": "http://193.47.62.44/hls/JFFFAAQQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvQBhprGwVQA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYzA1NS03NmVlLWFkNWItMmU2NWRmYzA3ZTk0GQE4oQWhAnghL3BsYXliYWNrL20venZjanZjeGV3ci96dmNqdmN4ZXdyWCCw09XnI-l_MN5rK5L2xA3ANE0Ln_Gv9MjIgUC4BmASMw/fra-nitro/playback/m/zvcjvcxewr/zvcjvcxewr/cenc.mpd?|drmScheme=clearkey&drmLicense=12418be9de0ac666be488f79a7de55c2:628c1abea25b265ac4ae6af7cd422d9a",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
