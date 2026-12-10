@@ -1,7 +1,7 @@
 {
-  "last_updated": "10 Dec 2026, 11:51:15 PM BST",
-  "last_updated_iso": "2026-12-10T17:51:15.239Z",
-  "total_events": 396,
+  "last_updated": "10 Dec 2026, 11:52:18 PM BST",
+  "last_updated_iso": "2026-12-10T17:52:18.393Z",
+  "total_events": 395,
   "events": [
     {
       "id": "3713",
@@ -48,70 +48,6 @@
           "name": "UNITE8 HIN HD",
           "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
           "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
-      "id": "3689",
-      "date": "10/12/2026",
-      "time": "9:30 PM",
-      "league": "Football | UEFA Conference League",
-      "team1": "Kairat Almaty",
-      "team2": "Craiova",
-      "logo1": "https://img.sofascore.com/api/v1/team/5172/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/116223/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "sonyliv - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/gmwbep1ho6/out/v1/a1fd6df5a62e4321940ad56516a2e524/cenc.mpd?|drmScheme=clearkey&drmLicense=60cc7f1411965ea768d5739097fe2aca:3b0550f23da23039d974f249e205a0d2",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - alt",
-          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/gmwbep1ho6/out/v1/a1fd6df5a62e4321940ad56516a2e524/cenc.mpd?|drmScheme=clearkey&drmLicense=60cc7f1411965ea768d5739097fe2aca:3b0550f23da23039d974f249e205a0d2",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel19.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796912494-0-0-e114089c2470f713adbd34b60e4722a7",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.55/hls/IMMMAAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "NOVA SPORTS FHD",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "hd quality",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -963,6 +899,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://ABKWPI7AAAAAAAAMBYYXDM3OK4QKW.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqioBhprGuIoA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTZlZjEtNzA2Yy05ZWYwLWM3MzVhZjNjMWEyORkBOKEFoQJ4IS9wbGF5YmFjay9tL2ZhYnNhMGNubmYvZmFic2EwY25uZlggIi7RVR3py4M4PCSFfpXlUQVpFb6VJTmmo9sB6zvCDPc/fra-nitro/playback/m/fabsa0cnnf/fabsa0cnnf/cenc.mpd?|drmScheme=clearkey&drmLicense=5775bb43da2fba3abd0881c51c87e719:94f932b6b7a1401aff51558e6e6e4fe5",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -999,6 +942,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://ABKWPI7AAAAAAAAMBKI6E6WKLSGAG.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqixBhprGuIxA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTkyZGItNzUzZS05NmYzLWMwMjAyZGU3OWMzZBkBOKEFoQJ4IS9wbGF5YmFjay9tL2w1Y3BwdWl3bWMvbDVjcHB1aXdtY1ggh8CjdGc1JZ5BaktKE_dzcBleaciPdZgKEko9dja3COk/fra-nitro/playback/m/l5cppuiwmc/l5cppuiwmc/cenc.mpd?|drmScheme=clearkey&drmLicense=ead5322566bde33d66a849c7fcba0c87:fbdfced63fd3e7a156152b2d913044ad",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -1033,6 +983,13 @@
           "name": "Server - 3",
           "url": "http://193.47.62.55/hls/NFFFFAA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqjEBhprGuJEA2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtZGMxZC03NGQ3LTlkZDAtMTkxNDk2N2UwMTNkGQE4oQWhAnghL3BsYXliYWNrL20vcjRiaWFmdmJxYS9yNGJpYWZ2YnFhWCBLo1vBFewlobyBKaMNoinBQXP80zGrv-pj2sH-IsEsIA/lhr-nitro/playback/m/r4biafvbqa/r4biafvbqa/cenc.mpd?|drmScheme=clearkey&drmLicense=20fd7254c1081959b87419998343f5b6:27e05685757ecc63d3d351a89aba009e",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -1083,6 +1040,13 @@
           "name": "Server - 3",
           "url": "http://193.47.62.55/hls/NFFFFA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://a186live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqiPBhprGuIPA2Zha2FtYWkCeChmaWQ6MDFhMjYxMDMtMGE3YS03MTAyLWEzOGQtZmVhNmNkOWVhZTUxGQE4oQWhAnghL3BsYXliYWNrL20vYzRhenk3ejhudC9jNGF6eTd6OG50WCBfdKlM7g080ScXFr30szijjcfDRaSu9hSrF_Nx6FejvA/lhr-nitro/playback/m/c4azy7z8nt/c4azy7z8nt/cenc.mpd?|drmScheme=clearkey&drmLicense=410717b52f6d5382dc2359f8c2d2c401:7fce534dbe5eadce7fb47c47b4b6835c",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
