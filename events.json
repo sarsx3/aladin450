@@ -1,7 +1,7 @@
 {
-  "last_updated": "10 Dec 2026, 06:49:19 PM BST",
-  "last_updated_iso": "2026-12-10T12:49:19.847Z",
-  "total_events": 401,
+  "last_updated": "10 Dec 2026, 06:50:23 PM BST",
+  "last_updated_iso": "2026-12-10T12:50:23.959Z",
+  "total_events": 403,
   "events": [
     {
       "id": "1",
@@ -5802,6 +5802,34 @@
       "logo1": "https://img.sofascore.com/api/v1/team/187762/image",
       "logo2": "https://img.sofascore.com/api/v1/team/187736/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": []
+    },
+    {
+      "id": "4118",
+      "date": "12/12/2026",
+      "time": "6:00 AM",
+      "league": "Cricket | Women's T20 International",
+      "team1": "New Zealand Women",
+      "team2": "Bangladesh Women",
+      "logo1": "https://img.sofascore.com/api/v1/team/187755/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/187744/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": []
+    },
+    {
+      "id": "4119",
+      "date": "15/12/2026",
+      "time": "9:00 AM",
+      "league": "Cricket | Women's T20 International",
+      "team1": "New Zealand Women",
+      "team2": "Bangladesh Women",
+      "logo1": "https://img.sofascore.com/api/v1/team/187755/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/187744/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
       "isHot": false,
       "visibility": "unpublic",
       "streams": []
