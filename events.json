@@ -1,6 +1,6 @@
 {
-  "last_updated": "11 Dec 2026, 02:22:15 AM BST",
-  "last_updated_iso": "2026-12-10T20:22:15.596Z",
+  "last_updated": "11 Dec 2026, 02:23:24 AM BST",
+  "last_updated_iso": "2026-12-10T20:23:24.050Z",
   "total_events": 374,
   "events": [
     {
@@ -256,6 +256,20 @@
           "name": "Server - 3",
           "url": "http://193.47.62.44/hls/JFFFAAQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd?|drmScheme=clearkey&drmLicense=5d075a3a02b3f877501e14e91c2c7732:956463e9430c40c3a2e5474f32a0f606",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd?|drmScheme=clearkey&drmLicense=5d075a3a02b3f877501e14e91c2c7732:956463e9430c40c3a2e5474f32a0f606",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
