@@ -1,6 +1,6 @@
 {
-  "last_updated": "10 Dec 2026, 04:38:15 PM BST",
-  "last_updated_iso": "2026-12-10T10:38:15.842Z",
+  "last_updated": "10 Dec 2026, 04:39:14 PM BST",
+  "last_updated_iso": "2026-12-10T10:39:14.850Z",
   "total_events": 343,
   "events": [
     {
@@ -129,7 +129,43 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/e4iomjs1ov/out/v1/523fd3616e3a4593b197e7622e566da8/cenc.mpd?|drmScheme=clearkey&drmLicense=0deaad7e7ee0944d0e02da0c78475cc9:95e2a5a89d30addacab1abc6bd775144",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/e4iomjs1ov/out/v1/523fd3616e3a4593b197e7622e566da8/cenc.mpd?|drmScheme=clearkey&drmLicense=0deaad7e7ee0944d0e02da0c78475cc9:95e2a5a89d30addacab1abc6bd775144",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001796898180-0-0-ec0da8f969b80da2a66a50a59f9a3a56",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.55/hls/GOOOAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3706",
