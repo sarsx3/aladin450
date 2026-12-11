@@ -1,6 +1,6 @@
 {
-  "last_updated": "11 Dec 2026, 02:42:14 PM BST",
-  "last_updated_iso": "2026-12-11T08:42:14.668Z",
+  "last_updated": "11 Dec 2026, 02:43:15 PM BST",
+  "last_updated_iso": "2026-12-11T08:43:15.900Z",
   "total_events": 356,
   "events": [
     {
@@ -207,7 +207,29 @@
       "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd?|drmScheme=clearkey&drmLicense=35544d33f4281d660fc6e1ba7fec2dc1:e77e078120a78136c0ad34ceb5a3235d",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd?|drmScheme=clearkey&drmLicense=35544d33f4281d660fc6e1ba7fec2dc1:e77e078120a78136c0ad34ceb5a3235d",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - (bd)",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797027232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4a4605e272551880bec919a4fa0d3e4179bf5a6047836e1bbc4df94c362644b4",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3743",
