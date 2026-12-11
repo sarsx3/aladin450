@@ -1,7 +1,7 @@
 {
-  "last_updated": "11 Dec 2026, 02:50:25 PM BST",
-  "last_updated_iso": "2026-12-11T08:50:25.939Z",
-  "total_events": 356,
+  "last_updated": "11 Dec 2026, 02:51:14 PM BST",
+  "last_updated_iso": "2026-12-11T08:51:14.015Z",
+  "total_events": 355,
   "events": [
     {
       "id": "3671",
@@ -82,49 +82,6 @@
         {
           "name": "fancode - Aq",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
-      "id": "3748",
-      "date": "11/12/2026",
-      "time": "11:00 AM",
-      "league": "Cricket | ACC Women's U19 Asia Cup",
-      "team1": "Pakistan Women U19",
-      "team2": "Thailand Women U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/187754/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/4730/image",
-      "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server 1",
-          "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
-          "referer": "",
-          "userAgent": "",
-          "drm": ""
-        },
-        {
-          "name": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ab2vxqlhjc/out/v1/2f8913d1d52c460b969753ed3783a3d7/cenc.mpd?|drmScheme=clearkey&drmLicense=0bf02490ade4313d49cabb117908d4ad:0dc17be21d872e4c49c01cf3b3bee958",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ab2vxqlhjc/out/v1/2f8913d1d52c460b969753ed3783a3d7/cenc.mpd?|drmScheme=clearkey&drmLicense=0bf02490ade4313d49cabb117908d4ad:0dc17be21d872e4c49c01cf3b3bee958",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - (bd)",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797027232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4a4605e272551880bec919a4fa0d3e4179bf5a6047836e1bbc4df94c362644b4",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
