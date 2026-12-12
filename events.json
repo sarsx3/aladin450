@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 09:25:25 PM BST",
-  "last_updated_iso": "2026-12-12T15:25:25.629Z",
+  "last_updated": "12 Dec 2026, 09:26:13 PM BST",
+  "last_updated_iso": "2026-12-12T15:26:13.977Z",
   "total_events": 322,
   "events": [
     {
@@ -887,6 +887,13 @@
           "name": "Server - 3",
           "url": "http://193.47.62.59/hls/KSSSAAQQQQA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "cbs sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd?|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
