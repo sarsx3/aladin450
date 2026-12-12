@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 09:36:15 PM BST",
-  "last_updated_iso": "2026-12-12T15:36:15.185Z",
+  "last_updated": "12 Dec 2026, 09:37:12 PM BST",
+  "last_updated_iso": "2026-12-12T15:37:12.474Z",
   "total_events": 322,
   "events": [
     {
@@ -1415,6 +1415,13 @@
           "name": "Server - 1",
           "url": "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=bef399436ae519436905d8f9298631fe&wsABSTime=1797128412",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "HYPERMOTION",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd?|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
