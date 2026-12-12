@@ -1,7 +1,7 @@
 {
-  "last_updated": "12 Dec 2026, 07:03:13 PM BST",
-  "last_updated_iso": "2026-12-12T13:03:13.481Z",
-  "total_events": 336,
+  "last_updated": "12 Dec 2026, 07:04:13 PM BST",
+  "last_updated_iso": "2026-12-12T13:04:13.892Z",
+  "total_events": 335,
   "events": [
     {
       "id": "1",
@@ -210,49 +210,6 @@
           "name": "Tapmad - Aq",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "referer": "https://www.tapmad.com/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
-      "id": "3812",
-      "date": "12/12/2026",
-      "time": "3:00 PM",
-      "league": "Cricket | DP World Women's U19 Asia Cup",
-      "team1": "Bangladesh Women U19",
-      "team2": "Sri Lanka Women U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/187744/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187756/image",
-      "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd?|drmScheme=clearkey&drmLicense=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd?|drmScheme=clearkey&drmLicense=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - (bd)",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797107581~acl=/*~id=96840191079988580996410624222818~hmac=87eacdc75d4e4f18d4b12d4b41824ded20f874b46b0339bf3245e9100164bfa2",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "STARZPLAY - AQ",
-          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
-          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
