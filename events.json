@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 09:23:12 PM BST",
-  "last_updated_iso": "2026-12-12T15:23:12.661Z",
+  "last_updated": "12 Dec 2026, 09:24:14 PM BST",
+  "last_updated_iso": "2026-12-12T15:24:14.909Z",
   "total_events": 322,
   "events": [
     {
@@ -779,6 +779,13 @@
         {
           "name": "Server - 7",
           "url": "https://live1920.myloventransitcdn.com/livecdn/channel-18.m3u8?auth_key=3000001797044942-0-0-26bec68ba467dc183f43b0520ac485c7",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://hlsdemo2.furcaloid.com/live/00584136.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
