@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 08:57:15 PM BST",
-  "last_updated_iso": "2026-12-12T14:57:15.617Z",
+  "last_updated": "12 Dec 2026, 08:58:13 PM BST",
+  "last_updated_iso": "2026-12-12T14:58:13.312Z",
   "total_events": 331,
   "events": [
     {
@@ -1678,7 +1678,15 @@
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v2/Competitions/light/12",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=bef399436ae519436905d8f9298631fe&wsABSTime=1797128412",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3792",
