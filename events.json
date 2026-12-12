@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 03:32:14 PM BST",
-  "last_updated_iso": "2026-12-12T09:32:14.788Z",
+  "last_updated": "12 Dec 2026, 03:33:13 PM BST",
+  "last_updated_iso": "2026-12-12T09:33:13.471Z",
   "total_events": 338,
   "events": [
     {
@@ -231,6 +231,13 @@
         {
           "name": "Star sports hd",
           "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
