@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 11:07:19 PM BST",
-  "last_updated_iso": "2026-12-12T17:07:19.122Z",
+  "last_updated": "12 Dec 2026, 11:08:15 PM BST",
+  "last_updated_iso": "2026-12-12T17:08:15.015Z",
   "total_events": 314,
   "events": [
     {
@@ -1606,6 +1606,20 @@
           "name": "Server - 9",
           "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1797093731-0-0-bc5a6b760bb6da25e3c85afed6214293",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "d sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
