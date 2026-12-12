@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 11:22:14 PM BST",
-  "last_updated_iso": "2026-12-12T17:22:14.888Z",
+  "last_updated": "12 Dec 2026, 11:23:18 PM BST",
+  "last_updated_iso": "2026-12-12T17:23:18.426Z",
   "total_events": 293,
   "events": [
     {
@@ -652,6 +652,13 @@
           "name": "Server - 14",
           "url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=3fc8a1f65e23f90bc9ae2723dd0b531a&txTime=6b1dc067",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://hlsdemo2.furcaloid.com/live/00584134.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
