@@ -1,7 +1,7 @@
 {
-  "last_updated": "12 Dec 2026, 01:13:13 PM BST",
-  "last_updated_iso": "2026-12-12T07:13:13.855Z",
-  "total_events": 339,
+  "last_updated": "12 Dec 2026, 01:14:15 PM BST",
+  "last_updated_iso": "2026-12-12T07:14:15.039Z",
+  "total_events": 338,
   "events": [
     {
       "id": "3671",
@@ -4877,35 +4877,6 @@
       "isHot": false,
       "visibility": "public",
       "streams": []
-    },
-    {
-      "id": "4118",
-      "date": "12/12/2026",
-      "time": "6:00 AM",
-      "league": "Cricket | Women's T20 International",
-      "team1": "New Zealand Women",
-      "team2": "Bangladesh Women",
-      "logo1": "https://img.sofascore.com/api/v1/team/187755/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187744/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "TNT SPORTS - aq",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - aq",
-          "url": "https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1112/ENG/master.m3u8?hdnea=exp=1797090229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6bdbf225eb8fd0c81dab10dc85f1b25e406d15b656a5e978e1d1cacf81635add",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
     },
     {
       "id": "4119",
