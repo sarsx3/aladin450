@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 11:23:18 PM BST",
-  "last_updated_iso": "2026-12-12T17:23:18.426Z",
+  "last_updated": "12 Dec 2026, 11:24:14 PM BST",
+  "last_updated_iso": "2026-12-12T17:24:14.795Z",
   "total_events": 293,
   "events": [
     {
@@ -821,6 +821,13 @@
         {
           "name": "CazeTv - aq",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://hlsdemo2.furcaloid.com/live/00586322.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
