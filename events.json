@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 01:57:20 PM BST",
-  "last_updated_iso": "2026-12-12T07:57:20.496Z",
+  "last_updated": "12 Dec 2026, 01:58:13 PM BST",
+  "last_updated_iso": "2026-12-12T07:58:13.851Z",
   "total_events": 338,
   "events": [
     {
@@ -217,6 +217,13 @@
         {
           "name": "a sports - aq",
           "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "a sports hd",
+          "url": "http://starhub.pro/live/Ija123/Ija123/43444.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
