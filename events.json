@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 06:33:16 PM BST",
-  "last_updated_iso": "2026-12-12T12:33:16.868Z",
+  "last_updated": "12 Dec 2026, 06:34:13 PM BST",
+  "last_updated_iso": "2026-12-12T12:34:13.678Z",
   "total_events": 337,
   "events": [
     {
@@ -510,6 +510,13 @@
         {
           "name": "Server - 6",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Bein Sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd?|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
