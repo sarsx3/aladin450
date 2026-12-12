@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 09:24:14 PM BST",
-  "last_updated_iso": "2026-12-12T15:24:14.909Z",
+  "last_updated": "12 Dec 2026, 09:25:25 PM BST",
+  "last_updated_iso": "2026-12-12T15:25:25.629Z",
   "total_events": 322,
   "events": [
     {
@@ -843,6 +843,13 @@
         {
           "name": "Server - 6",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Sky Sport Mix - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd?|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
