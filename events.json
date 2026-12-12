@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 03:12:14 PM BST",
-  "last_updated_iso": "2026-12-12T09:12:14.751Z",
+  "last_updated": "12 Dec 2026, 03:13:16 PM BST",
+  "last_updated_iso": "2026-12-12T09:13:16.547Z",
   "total_events": 338,
   "events": [
     {
@@ -224,6 +224,13 @@
         {
           "name": "a sports hd",
           "url": "http://starhub.pro/live/Ija123/Ija123/43444.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Star sports hd",
+          "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
