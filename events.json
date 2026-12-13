@@ -1,6 +1,6 @@
 {
-  "last_updated": "14 Dec 2026, 12:59:14 AM BST",
-  "last_updated_iso": "2026-12-13T18:59:14.089Z",
+  "last_updated": "14 Dec 2026, 01:00:33 AM BST",
+  "last_updated_iso": "2026-12-13T19:00:33.065Z",
   "total_events": 232,
   "events": [
     {
@@ -445,6 +445,13 @@
           "name": "Server - 11",
           "url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=8aa425bdd90b28dc0add92205f8f523f&txTime=6b1ee3bb",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://edge1.candyshop.st/live3/tv401879207/index.m3u8?st=SNoinKaOzjZYDgcUVPYSfg&e=1797197408",
+          "referer": "https://in-streams.click/livetv/hls.php?stream=tv401879207",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
