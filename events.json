@@ -1,6 +1,6 @@
 {
-  "last_updated": "14 Dec 2026, 01:03:12 AM BST",
-  "last_updated_iso": "2026-12-13T19:03:12.968Z",
+  "last_updated": "14 Dec 2026, 01:04:15 AM BST",
+  "last_updated_iso": "2026-12-13T19:04:15.959Z",
   "total_events": 232,
   "events": [
     {
@@ -449,9 +449,23 @@
           "drm": ""
         },
         {
-          "name": "hd quality",
+          "name": "hd quality 3",
           "url": "https://edge1.candyshop.st/live3/tv401879207/index.m3u8?st=SNoinKaOzjZYDgcUVPYSfg&e=1797197408",
           "referer": "https://in-streams.click/livetv/hls.php?stream=tv401879207",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "HD QUALITY",
+          "url": "https://hdl4.hzzdkj.cn/live/82872931.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality 2",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558631_gqzm.m3u8?auth_key=1797191221-0-0-58b3c21c9c5c0a822cb16ffeba7673c6&token=33eea838257434d4&device=4&platform=rrty",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
