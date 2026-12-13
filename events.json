@@ -1,6 +1,6 @@
 {
-  "last_updated": "13 Dec 2026, 08:39:13 PM BST",
-  "last_updated_iso": "2026-12-13T14:39:13.296Z",
+  "last_updated": "13 Dec 2026, 08:40:32 PM BST",
+  "last_updated_iso": "2026-12-13T14:40:32.184Z",
   "total_events": 259,
   "events": [
     {
@@ -189,6 +189,13 @@
           "name": "low quality",
           "url": "http://193.47.62.59/hls/KIIIA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SKY SPORT PL FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s2r7qtpwwh/out/v1/cb9c8a4389b148889a2d4fc0e1b7b490/cenc.mpd?|drmScheme=clearkey&drmLicense=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
