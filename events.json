@@ -1,6 +1,6 @@
 {
-  "last_updated": "13 Dec 2026, 05:02:16 PM BST",
-  "last_updated_iso": "2026-12-13T11:02:16.807Z",
+  "last_updated": "13 Dec 2026, 05:03:12 PM BST",
+  "last_updated_iso": "2026-12-13T11:03:12.107Z",
   "total_events": 267,
   "events": [
     {
@@ -372,6 +372,13 @@
           "name": "SportDigital Fussball",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd??|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.50/hls/K888A.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
