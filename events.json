@@ -1,6 +1,6 @@
 {
-  "last_updated": "13 Dec 2026, 07:43:16 PM BST",
-  "last_updated_iso": "2026-12-13T13:43:16.182Z",
+  "last_updated": "13 Dec 2026, 07:44:15 PM BST",
+  "last_updated_iso": "2026-12-13T13:44:15.437Z",
   "total_events": 267,
   "events": [
     {
@@ -641,7 +641,22 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "sonyliv - aq",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797211824~acl=/*~id=32956165677527913538118116908477~hmac=20a00c98c15016b725de19c8157c4af0fc1f9ce36529e619fc78291f1011ba39",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 1",
+          "url": "http://193.47.62.44/hls/K111AAQQQQQA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3840",
