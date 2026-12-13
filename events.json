@@ -1,6 +1,6 @@
 {
-  "last_updated": "13 Dec 2026, 09:19:12 PM BST",
-  "last_updated_iso": "2026-12-13T15:19:12.112Z",
+  "last_updated": "13 Dec 2026, 09:20:20 PM BST",
+  "last_updated_iso": "2026-12-13T15:20:20.527Z",
   "total_events": 254,
   "events": [
     {
@@ -956,6 +956,20 @@
         {
           "name": "low quality",
           "url": "http://193.47.62.44/hls/E777QQQQQAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://hdl4.hzzdkj.cn/live/10902583.m3u8",
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
