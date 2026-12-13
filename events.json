@@ -1,6 +1,6 @@
 {
-  "last_updated": "13 Dec 2026, 06:58:14 PM BST",
-  "last_updated_iso": "2026-12-13T12:58:14.055Z",
+  "last_updated": "13 Dec 2026, 06:59:13 PM BST",
+  "last_updated_iso": "2026-12-13T12:59:13.074Z",
   "total_events": 267,
   "events": [
     {
@@ -691,6 +691,13 @@
         {
           "name": "Server - 5",
           "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-5.m3u8?auth_key=3000001797164223-0-0-912bb62ebbe62a22217fce3de73f9002",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fancode - Aq",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
