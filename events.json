@@ -1,6 +1,6 @@
 {
-  "last_updated": "14 Dec 2026, 12:03:13 AM BST",
-  "last_updated_iso": "2026-12-13T18:03:13.229Z",
+  "last_updated": "14 Dec 2026, 12:04:14 AM BST",
+  "last_updated_iso": "2026-12-13T18:04:14.883Z",
   "total_events": 238,
   "events": [
     {
@@ -615,6 +615,13 @@
           "name": "Server - 3",
           "url": "http://193.47.62.44/hls/SYYYAAA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "laliga hypermotion",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd?|drmScheme=clearkey&drmLicense=5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
