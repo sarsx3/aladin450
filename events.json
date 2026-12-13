@@ -1,6 +1,6 @@
 {
-  "last_updated": "13 Dec 2026, 09:28:14 PM BST",
-  "last_updated_iso": "2026-12-13T15:28:14.872Z",
+  "last_updated": "13 Dec 2026, 09:29:14 PM BST",
+  "last_updated_iso": "2026-12-13T15:29:14.630Z",
   "total_events": 254,
   "events": [
     {
@@ -821,6 +821,13 @@
           "name": "Server - 2",
           "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797171580-0-0-1d56353af1d298c1f08501919a3efa79",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.44/hls/4BBBAAAQQQQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
