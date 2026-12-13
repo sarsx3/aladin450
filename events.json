@@ -1,6 +1,6 @@
 {
-  "last_updated": "13 Dec 2026, 01:47:12 PM BST",
-  "last_updated_iso": "2026-12-13T07:47:12.700Z",
+  "last_updated": "13 Dec 2026, 01:48:16 PM BST",
+  "last_updated_iso": "2026-12-13T07:48:16.048Z",
   "total_events": 269,
   "events": [
     {
@@ -643,6 +643,13 @@
         {
           "name": "sonyliv - (bd)",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797187436~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b091b585673ff2759ecc678599d39e643e15959ce63b77dacb7ba4502d59a604",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "STARZPLAY - AQ",
+          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
