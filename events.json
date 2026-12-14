@@ -1,6 +1,6 @@
 {
-  "last_updated": "14 Dec 2026, 06:17:13 AM BST",
-  "last_updated_iso": "2026-12-14T00:17:13.057Z",
+  "last_updated": "14 Dec 2026, 06:18:14 AM BST",
+  "last_updated_iso": "2026-12-14T00:18:14.870Z",
   "total_events": 223,
   "events": [
     {
@@ -759,7 +759,7 @@
       "team1": "Bologna",
       "team2": "Palermo",
       "logo1": "https://img.sofascore.com/api/v1/team/2685/image",
-      "logo2": "",
+      "logo2": "https://img.sofascore.com/api/v1/team/2715/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/328/image",
       "isHot": false,
       "visibility": "public",
