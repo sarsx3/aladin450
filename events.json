@@ -1,58 +1,8 @@
 {
-  "last_updated": "14 Dec 2026, 10:17:13 PM BST",
-  "last_updated_iso": "2026-12-14T16:17:13.715Z",
-  "total_events": 215,
+  "last_updated": "14 Dec 2026, 10:18:15 PM BST",
+  "last_updated_iso": "2026-12-14T16:18:15.972Z",
+  "total_events": 214,
   "events": [
-    {
-      "id": "3875",
-      "date": "14/12/2026",
-      "time": "8:00 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Kerala Blasters",
-      "team2": "Punjab FC",
-      "logo1": "https://img.sofascore.com/api/v1/team/174598/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/230661/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Sony SPORTS TEN 2 hd",
-          "url": "http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.SONY.SPORTS.TEN.2.HD&sm=.m3u8",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797240194-0-0-3b70f8d2704ab06a3bf09d0af9298d9d",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - aq",
-          "url": "https://sonydaimenew.akamaized.net/hls/live/2120300/footlive1412/ENG/master.m3u8?hdnea=exp=1797304335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5f01720a98f6e083791cf479843fb6bea2d9e8b744aed78f78b8141339c10aef",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Sony ten 2 - aq",
-          "url": "http://live.balajibroadband.com:3500/live/891.m3u8",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
     {
       "id": "3878",
       "date": "14/12/2026",
