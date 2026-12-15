@@ -1,6 +1,6 @@
 {
-  "last_updated": "15 Dec 2026, 08:25:17 PM BST",
-  "last_updated_iso": "2026-12-15T14:25:17.476Z",
+  "last_updated": "15 Dec 2026, 08:26:16 PM BST",
+  "last_updated_iso": "2026-12-15T14:26:16.311Z",
   "total_events": 223,
   "events": [
     {
@@ -34,6 +34,27 @@
           "name": "Server - 3",
           "url": "http://193.47.62.59/hls/NDDDAAAaA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=8fe14eb3dbccab50ffe6b1b221e84e96&txTime=6b217c2f",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=56ec835aa922ea03a1638c5622c367fb&txTime=6b217bb7",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 6",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
