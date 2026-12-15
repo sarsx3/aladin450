@@ -1,6 +1,6 @@
 {
-  "last_updated": "15 Dec 2026, 08:43:12 PM BST",
-  "last_updated_iso": "2026-12-15T14:43:12.874Z",
+  "last_updated": "15 Dec 2026, 08:44:14 PM BST",
+  "last_updated_iso": "2026-12-15T14:44:14.879Z",
   "total_events": 223,
   "events": [
     {
@@ -54,6 +54,13 @@
         {
           "name": "Server - 6",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FOX DEPORTES FHD",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
