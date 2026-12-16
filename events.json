@@ -1,6 +1,6 @@
 {
-  "last_updated": "17 Dec 2026, 01:37:13 AM BST",
-  "last_updated_iso": "2026-12-16T19:37:13.952Z",
+  "last_updated": "17 Dec 2026, 01:38:15 AM BST",
+  "last_updated_iso": "2026-12-16T19:38:15.807Z",
   "total_events": 201,
   "events": [
     {
@@ -103,6 +103,13 @@
         {
           "name": "Server - 8",
           "url": "https://pull.niur.live/live/stream-9912136_lhd.m3u8?txSecret=6f5a8c1a37cba8c8eebd7f34900e0c8c&txTime=6b23062b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd?|drmScheme=clearkey&drmLicense=e86f6163bf1362b33411fa5c8fa18a76:ba33ce0d5b3162e780c299167c977fd5",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
