@@ -1,6 +1,6 @@
 {
-  "last_updated": "16 Dec 2026, 11:52:23 PM BST",
-  "last_updated_iso": "2026-12-16T17:52:23.867Z",
+  "last_updated": "16 Dec 2026, 11:53:12 PM BST",
+  "last_updated_iso": "2026-12-16T17:53:12.854Z",
   "total_events": 204,
   "events": [
     {
@@ -622,7 +622,15 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/329/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=a7a551cb167e9e37a74deac5a89487c4&wsABSTime=1797484807",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3938",
