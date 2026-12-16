@@ -1,6 +1,6 @@
 {
-  "last_updated": "17 Dec 2026, 02:20:26 AM BST",
-  "last_updated_iso": "2026-12-16T20:20:26.074Z",
+  "last_updated": "17 Dec 2026, 02:21:14 AM BST",
+  "last_updated_iso": "2026-12-16T20:21:14.124Z",
   "total_events": 198,
   "events": [
     {
@@ -532,6 +532,13 @@
           "name": "Server - 4",
           "url": "http://193.47.62.43/hls/IPPPQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a8foawrzue/out/v1/caaeca5423a44b73bf98d454bd96d287/cenc.mpd?|drmScheme=clearkey&drmLicense=b5cda5c2a4a34d16d094a9050a416c3f:07996e339d5260ec633f43c6ecfb91fd",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
