@@ -1,7 +1,7 @@
 {
-  "last_updated": "16 Dec 2026, 07:35:20 PM BST",
-  "last_updated_iso": "2026-12-16T13:35:20.693Z",
-  "total_events": 211,
+  "last_updated": "16 Dec 2026, 07:36:15 PM BST",
+  "last_updated_iso": "2026-12-16T13:36:15.884Z",
+  "total_events": 210,
   "events": [
     {
       "id": "1",
@@ -45,49 +45,6 @@
       "isHot": false,
       "visibility": "unpublic",
       "streams": []
-    },
-    {
-      "id": "3902",
-      "date": "16/12/2026",
-      "time": "5:30 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Chennaiyin",
-      "team2": "Inter Kashi",
-      "logo1": "https://img.sofascore.com/api/v1/team/174590/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/494686/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "sonyliv - aq",
-          "url": "https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797469924~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d4208dc044b54906189a685c0c36483cf4390c882d93f2ca102805752b2ead28",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797420062-0-0-e38fdcf6c74564af9b0d75c811215400",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.41/hls/JRRRAAAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
     },
     {
       "id": "3903",
@@ -176,8 +133,8 @@
     },
     {
       "id": "3913",
-      "date": "16/12/2026",
-      "time": "8:00 PM",
+      "date": "18/12/2026",
+      "time": "12:00 AM",
       "league": "Football | Copa del Rey",
       "team1": "Andorra",
       "team2": "Tenerife",
