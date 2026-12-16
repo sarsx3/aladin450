@@ -1,7 +1,7 @@
 {
-  "last_updated": "16 Dec 2026, 02:43:13 PM BST",
-  "last_updated_iso": "2026-12-16T08:43:13.276Z",
-  "total_events": 212,
+  "last_updated": "16 Dec 2026, 02:44:26 PM BST",
+  "last_updated_iso": "2026-12-16T08:44:26.025Z",
+  "total_events": 211,
   "events": [
     {
       "id": "1",
@@ -115,42 +115,6 @@
       "isHot": false,
       "visibility": "public",
       "streams": []
-    },
-    {
-      "id": "3914",
-      "date": "16/12/2026",
-      "time": "11:00 AM",
-      "league": "Cricket | DP World Women's U19 Asia Cup",
-      "team1": "Bangladesh Women U19",
-      "team2": "United Arab Emirates Women U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/187744/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/4727/image",
-      "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd?|drmScheme=clearkey&drmLicense=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd?|drmScheme=clearkey&drmLicense=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - (bd)",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797438348~acl=/*~id=16177843303169301117831527347122~hmac=fd213f9b4e9297c14ad1290117de665dd678d1e4c73c03e0bca74175344cb68e",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
     },
     {
       "id": "3915",
