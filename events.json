@@ -1,37 +1,8 @@
 {
-  "last_updated": "16 Dec 2026, 07:59:15 PM BST",
-  "last_updated_iso": "2026-12-16T13:59:15.301Z",
-  "total_events": 210,
+  "last_updated": "16 Dec 2026, 08:00:36 PM BST",
+  "last_updated_iso": "2026-12-16T14:00:36.904Z",
+  "total_events": 209,
   "events": [
-    {
-      "id": "1",
-      "date": "16/12/2026",
-      "time": "11:30 AM",
-      "league": "Cricket | IPL Auction 2027",
-      "team1": "IPL Auction 2027",
-      "team2": "IPL Auction 2027",
-      "logo1": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-      "logo2": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-      "leagueLogo": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd?|drmScheme=clearkey&drmLicense=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd?|drmScheme=clearkey&drmLicense=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
     {
       "id": "3",
       "date": "16/12/2026",
