@@ -1,6 +1,6 @@
 {
-  "last_updated": "17 Dec 2026, 02:11:14 AM BST",
-  "last_updated_iso": "2026-12-16T20:11:14.424Z",
+  "last_updated": "17 Dec 2026, 02:12:20 AM BST",
+  "last_updated_iso": "2026-12-16T20:12:20.231Z",
   "total_events": 198,
   "events": [
     {
@@ -231,6 +231,20 @@
           "name": "hd quality",
           "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1ee56778-e8b1-4ee4-ad5d-96323b4cb45a/master.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/niindptdai/out/v1/1b75b89639d94b01ad1bfdbe4c7e8676/cenc.mpd?|drmScheme=clearkey&drmLicense=c3dc2a70abe1eadd9464a599a7588e4b:fd8049249d552ba9f92a5d512313de80",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bgjzbauvth/out/v1/808c000b9fc94d62aec1603685c0e172/cenc.mpd?|drmScheme=clearkey&drmLicense=78070cf742f3c5c702452a6b9058ac20:302eb3c7c5ef445a1e3945c4bbfa956d",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
