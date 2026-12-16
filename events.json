@@ -1,6 +1,6 @@
 {
-  "last_updated": "17 Dec 2026, 02:01:15 AM BST",
-  "last_updated_iso": "2026-12-16T20:01:15.889Z",
+  "last_updated": "17 Dec 2026, 02:02:16 AM BST",
+  "last_updated_iso": "2026-12-16T20:02:16.712Z",
   "total_events": 201,
   "events": [
     {
@@ -404,6 +404,20 @@
           "name": "Server - 2",
           "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797445411-0-0-2023d0697d0f8df88e46b991f63f80b1",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "http://193.47.62.43/hls/IPPPQQQQQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
