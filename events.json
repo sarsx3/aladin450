@@ -1,6 +1,6 @@
 {
-  "last_updated": "17 Dec 2026, 07:46:13 PM BST",
-  "last_updated_iso": "2026-12-17T13:46:13.890Z",
+  "last_updated": "17 Dec 2026, 07:47:16 PM BST",
+  "last_updated_iso": "2026-12-17T13:47:16.543Z",
   "total_events": 178,
   "events": [
     {
@@ -41,6 +41,13 @@
           "name": "Server - 3",
           "url": "http://193.47.62.59/hls/VEEEQQQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Sony sports hd",
+          "url": "http://103.16.24.4:8083/6.m3u8",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
