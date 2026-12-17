@@ -1,6 +1,6 @@
 {
-  "last_updated": "18 Dec 2026, 02:22:15 AM BST",
-  "last_updated_iso": "2026-12-17T20:22:15.254Z",
+  "last_updated": "18 Dec 2026, 02:23:19 AM BST",
+  "last_updated_iso": "2026-12-17T20:23:19.520Z",
   "total_events": 210,
   "events": [
     {
@@ -302,6 +302,13 @@
         {
           "name": "NOVA SPORTS FHD",
           "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PARAMOUNT+ FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7hm1wghz7f/out/v1/507085484d8446a4b82f797602db49db/cenc.mpd?|drmScheme=clearkey&drmLicense=8de63169a27f710505a3147c9b653f8f:d821c22f5902f458b0ab64eeab3a2b76",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
