@@ -1,6 +1,6 @@
 {
-  "last_updated": "17 Dec 2026, 01:51:14 PM BST",
-  "last_updated_iso": "2026-12-17T07:51:14.402Z",
+  "last_updated": "17 Dec 2026, 01:52:17 PM BST",
+  "last_updated_iso": "2026-12-17T07:52:17.671Z",
   "total_events": 181,
   "events": [
     {
@@ -160,6 +160,20 @@
         {
           "name": "willow - alt",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd?|drmScheme=clearkey&drmLicense=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SKY CRICKET - AQ",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "A SPORTS - AQ",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
