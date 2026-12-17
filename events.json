@@ -1,58 +1,8 @@
 {
-  "last_updated": "17 Dec 2026, 10:23:14 PM BST",
-  "last_updated_iso": "2026-12-17T16:23:14.200Z",
-  "total_events": 178,
+  "last_updated": "17 Dec 2026, 10:24:18 PM BST",
+  "last_updated_iso": "2026-12-17T16:24:18.437Z",
+  "total_events": 177,
   "events": [
-    {
-      "id": "3931",
-      "date": "17/12/2026",
-      "time": "8:00 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Bengaluru",
-      "team2": "East Bengal",
-      "logo1": "https://img.sofascore.com/api/v1/team/118670/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/40655/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "sonyliv - aq",
-          "url": "https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797563637~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f8afb11053f90a4225ec9846cfe1e77627a5a56c297196d4f92ae2e9504dfccb",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797510032-0-0-7030129604dfd185795b8d13c91712f4",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.59/hls/VEEEQQQQ.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Sony sports hd",
-          "url": "http://103.16.24.4:8083/6.m3u8",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
     {
       "id": "3933",
       "date": "17/12/2026",
