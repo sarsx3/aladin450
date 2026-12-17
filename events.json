@@ -1,6 +1,6 @@
 {
-  "last_updated": "17 Dec 2026, 11:54:16 PM BST",
-  "last_updated_iso": "2026-12-17T17:54:16.945Z",
+  "last_updated": "17 Dec 2026, 11:55:19 PM BST",
+  "last_updated_iso": "2026-12-17T17:55:19.344Z",
   "total_events": 176,
   "events": [
     {
@@ -684,6 +684,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "Server - 7",
+          "url": "http://193.47.62.41/hls/EEEE.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -704,6 +711,13 @@
           "name": "Server - 1",
           "url": "https://live1.quickscoreboardz.com/live/channel29.flv?wsSecret=161441eb77b5a406a6e85a8b5e9cb542&wsABSTime=1797571248",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel29/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "http://193.47.62.41/hls/EEEEA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
