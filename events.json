@@ -1,6 +1,6 @@
 {
-  "last_updated": "17 Dec 2026, 08:48:16 PM BST",
-  "last_updated_iso": "2026-12-17T14:48:16.024Z",
+  "last_updated": "17 Dec 2026, 08:49:37 PM BST",
+  "last_updated_iso": "2026-12-17T14:49:37.973Z",
   "total_events": 178,
   "events": [
     {
@@ -105,6 +105,13 @@
           "name": "Server - 6",
           "url": "http://193.47.62.59/hls/VEEEQQQQAA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
