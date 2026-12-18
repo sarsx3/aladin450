@@ -1,11 +1,11 @@
 {
-  "last_updated": "18 Dec 2026, 02:39:22 PM BST",
-  "last_updated_iso": "2026-12-18T08:39:22.026Z",
-  "total_events": 187,
+  "last_updated": "18 Dec 2026, 02:40:28 PM BST",
+  "last_updated_iso": "2026-12-18T08:40:28.182Z",
+  "total_events": 186,
   "events": [
     {
       "id": "3942",
-      "date": "18/12/2026",
+      "date": "19/12/2026",
       "time": "6:30 AM",
       "league": "Cricket | Trans-Tasman Trophy",
       "team1": "Australia",
@@ -1223,20 +1223,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/3061/image",
       "logo2": "https://img.sofascore.com/api/v1/team/6362/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:12.png/v4/Competitions/light/78",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
-    },
-    {
-      "id": "4055",
-      "date": "19/12/2026",
-      "time": "6:30 AM",
-      "league": "Cricket | ICC Test Championship",
-      "team1": "Australia",
-      "team2": "New Zealand",
-      "logo1": "https://img.sofascore.com/api/v1/team/187746/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187755/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
       "isHot": false,
       "visibility": "public",
       "streams": []
