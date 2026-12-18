@@ -1,6 +1,6 @@
 {
-  "last_updated": "18 Dec 2026, 02:21:18 PM BST",
-  "last_updated_iso": "2026-12-18T08:21:18.974Z",
+  "last_updated": "18 Dec 2026, 02:22:19 PM BST",
+  "last_updated_iso": "2026-12-18T08:22:19.507Z",
   "total_events": 187,
   "events": [
     {
@@ -436,6 +436,27 @@
         {
           "name": "willow - alt",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd?|drmScheme=clearkey&drmLicense=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "ptv sports - aq",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "TEN SPORTS - AQ",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "ptv sports hd",
+          "url": "https://live.msnetworks.net/ptv-sports/720p.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
