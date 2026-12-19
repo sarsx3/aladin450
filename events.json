@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 02:09:17 AM BST",
-  "last_updated_iso": "2026-12-19T20:09:17.168Z",
+  "last_updated": "20 Dec 2026, 02:10:27 AM BST",
+  "last_updated_iso": "2026-12-19T20:10:27.082Z",
   "total_events": 117,
   "events": [
     {
@@ -902,6 +902,20 @@
           "name": "Server - 9",
           "url": "https://pull.niues.live/live/stream-9912133_lhd.m3u8?auth_key=1797700571-0-0-6303514904d083b358fa703babb119d6",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN Multi Commentary",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnnzjuxdwz/out/v1/05569c1f950e4c739646653fbbf41535/cenc.mpd?|drmScheme=clearkey&drmLicense=d62152db364ec4273e691dfb30affa4a:d142cdc32ee88119f29cf1c78ae13450",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
