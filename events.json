@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 01:37:17 AM BST",
-  "last_updated_iso": "2026-12-19T19:37:17.849Z",
+  "last_updated": "20 Dec 2026, 01:38:34 AM BST",
+  "last_updated_iso": "2026-12-19T19:38:34.099Z",
   "total_events": 124,
   "events": [
     {
@@ -1052,6 +1052,13 @@
         {
           "name": "Server - 8",
           "url": "https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1797700571-0-0-19cb0c3fe7b6f82a805e4ac21d402840",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "cbs sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd?|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
