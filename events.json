@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 02:15:27 AM BST",
-  "last_updated_iso": "2026-12-19T20:15:27.040Z",
+  "last_updated": "20 Dec 2026, 02:16:17 AM BST",
+  "last_updated_iso": "2026-12-19T20:16:17.576Z",
   "total_events": 117,
   "events": [
     {
@@ -612,6 +612,27 @@
           "name": "PARAMOUNT+ FHD",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jlcnzncwlp/out/v1/92b3992a56434d7b89ef73811e410338/cenc.mpd?|drmScheme=clearkey&drmLicense=2e1ca3ae2b0e26ddb43f56a96a7919c1:52a543a6ab9ec5c09c48e81b7f213e1d",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549249_gqzm.m3u8?auth_key=1797712640-0-0-6392733c0eee824cc0d81dd190a3873b&token=76294c745a1955d3&device=4&platform=rrty",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality 2",
+          "url": "https://pullal-ibo.njyg56.com/live/sd-6Mwe5jbDXdxHNyjtLW.m3u8?auth_key=1798054537-0-0-2dd8b5a21c80fa272195e52257c1f495",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "low quality",
+          "url": "http://193.47.62.59/hls/J000AAAAAQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
