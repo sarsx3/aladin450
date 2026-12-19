@@ -1,6 +1,6 @@
 {
-  "last_updated": "19 Dec 2026, 06:23:18 PM BST",
-  "last_updated_iso": "2026-12-19T12:23:18.261Z",
+  "last_updated": "19 Dec 2026, 06:24:19 PM BST",
+  "last_updated_iso": "2026-12-19T12:24:19.800Z",
   "total_events": 168,
   "events": [
     {
@@ -602,6 +602,20 @@
           "name": "Server - 2",
           "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-4.flv?auth_key=3000001797679216-0-0-29679e22d1e9732ca9fb4733fcb00b98",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fancode - (BD 1080p)",
+          "url": "https://bd-mc-flive.fancode.com/mumbai/4250029_english_hls_c2203e71e350779_1ta-di_h264/1080p.m3u8?hdntl=Expires=1797769300~_GO=Generated~acl=/mumbai/4250029_english_hls_c2203e71e350779_1ta-di_h264/*~SessionID=1890000065807_fc-web_42c7a6a0-f689-47~Signature=ASnqjwEGs5tMt7rMRlJOrQPQKdXMwrj6U1_Mln4fVnv9ETcmbuEdZ7EQieuc4mJFrsK6SJsMLm-ySfPnsnKCsoyAkPUC",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fancode - (BD 720p)",
+          "url": "https://bd-mc-flive.fancode.com/mumbai/4250029_english_hls_c2203e71e350779_1ta-di_h264/720p.m3u8?hdntl=Expires=1797769300~_GO=Generated~acl=/mumbai/4250029_english_hls_c2203e71e350779_1ta-di_h264/*~SessionID=1890000065807_fc-web_42c7a6a0-f689-47~Signature=ASnqjwEGs5tMt7rMRlJOrQPQKdXMwrj6U1_Mln4fVnv9ETcmbuEdZ7EQieuc4mJFrsK6SJsMLm-ySfPnsnKCsoyAkPUC",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
