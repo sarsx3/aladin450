@@ -1,6 +1,6 @@
 {
-  "last_updated": "19 Dec 2026, 07:09:18 PM BST",
-  "last_updated_iso": "2026-12-19T13:09:18.057Z",
+  "last_updated": "19 Dec 2026, 07:10:27 PM BST",
+  "last_updated_iso": "2026-12-19T13:10:27.362Z",
   "total_events": 167,
   "events": [
     {
@@ -1266,6 +1266,13 @@
           "name": "Server - 6",
           "url": "https://live1.quickscoreboardz.com/live/channel19/playlist.m3u8?wsSecret=53f9846b6f65b87578eb7705274f8d03&wsABSTime=1797693970",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
