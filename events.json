@@ -1,6 +1,6 @@
 {
-  "last_updated": "19 Dec 2026, 02:05:21 PM BST",
-  "last_updated_iso": "2026-12-19T08:05:21.203Z",
+  "last_updated": "19 Dec 2026, 02:06:18 PM BST",
+  "last_updated_iso": "2026-12-19T08:06:18.470Z",
   "total_events": 170,
   "events": [
     {
@@ -1030,6 +1030,27 @@
         {
           "name": "PTV SPORTS HD",
           "url": "https://live.msnetworks.net/ptv-sports/720p.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd?|drmScheme=clearkey&drmLicense=cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd?|drmScheme=clearkey&drmLicense=cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
