@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 05:23:20 PM BST",
-  "last_updated_iso": "2026-12-20T11:23:20.887Z",
+  "last_updated": "20 Dec 2026, 05:24:38 PM BST",
+  "last_updated_iso": "2026-12-20T11:24:38.402Z",
   "total_events": 108,
   "events": [
     {
@@ -584,6 +584,13 @@
           "name": "Server - 5",
           "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797758493-0-0-ba7e83c69166dd164e8cce982cc5d9ee",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd?|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
