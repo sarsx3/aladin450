@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 08:18:22 PM BST",
-  "last_updated_iso": "2026-12-20T14:18:22.300Z",
+  "last_updated": "20 Dec 2026, 08:19:25 PM BST",
+  "last_updated_iso": "2026-12-20T14:19:25.871Z",
   "total_events": 102,
   "events": [
     {
@@ -898,6 +898,20 @@
         {
           "name": "Server - 5",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PARAMOUNT+ FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p4vv9tfoeb/out/v1/11a9dd5ccc6c436691a2bd79933fb3a0/cenc.mpd?|drmScheme=clearkey&drmLicense=9ef6b702f0f96ad957cc088caacf37ee:265680536d347d9b29d5bfda186b4339",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FUBO SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dcvgn4vto/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd?|drmScheme=clearkey&drmLicense=c97859fbdcb9a57c328157390bebfc34:8275bef0d478421c6aa940134b74be37",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
