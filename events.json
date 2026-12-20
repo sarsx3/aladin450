@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 08:17:18 PM BST",
-  "last_updated_iso": "2026-12-20T14:17:18.736Z",
+  "last_updated": "20 Dec 2026, 08:18:22 PM BST",
+  "last_updated_iso": "2026-12-20T14:18:22.300Z",
   "total_events": 102,
   "events": [
     {
@@ -584,6 +584,13 @@
         {
           "name": "SKY SPORTS PL - AQ",
           "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd?|drmScheme=clearkey&drmLicense=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
