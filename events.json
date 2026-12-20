@@ -1,6 +1,6 @@
 {
-  "last_updated": "21 Dec 2026, 05:29:25 AM BST",
-  "last_updated_iso": "2026-12-20T23:29:25.249Z",
+  "last_updated": "21 Dec 2026, 05:30:36 AM BST",
+  "last_updated_iso": "2026-12-20T23:30:36.173Z",
   "total_events": 147,
   "events": [
     {
@@ -48,6 +48,13 @@
           "name": "BD Server - hd",
           "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797801596-0-0-4f144ce989230652bc64466fc9ce485f",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "ESPN DEPORTES - AQ",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
