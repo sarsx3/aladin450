@@ -1,6 +1,6 @@
 {
-  "last_updated": "21 Dec 2026, 04:13:15 AM BST",
-  "last_updated_iso": "2026-12-20T22:13:15.474Z",
+  "last_updated": "21 Dec 2026, 04:14:23 AM BST",
+  "last_updated_iso": "2026-12-20T22:14:23.799Z",
   "total_events": 148,
   "events": [
     {
@@ -41,6 +41,13 @@
           "name": "Server - 2",
           "url": "http://193.47.62.50/hls/cacaca.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "BD Server - hd",
+          "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797801596-0-0-4f144ce989230652bc64466fc9ce485f",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
