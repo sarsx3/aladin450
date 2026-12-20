@@ -1,6 +1,6 @@
 {
-  "last_updated": "21 Dec 2026, 12:44:19 AM BST",
-  "last_updated_iso": "2026-12-20T18:44:19.264Z",
+  "last_updated": "21 Dec 2026, 12:45:28 AM BST",
+  "last_updated_iso": "2026-12-20T18:45:28.013Z",
   "total_events": 81,
   "events": [
     {
@@ -790,6 +790,13 @@
         {
           "name": "Server - 6",
           "url": "https://pull.niues.live/live/stream-532081_lhd.m3u8?auth_key=1797787391-0-0-8c437cf6e09d7acc6c746abccbe89b92",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w5xh545x5y/out/v1/b716c80fc1a4443c86ac10dda8f5949f/cenc.mpd?|drmScheme=clearkey&drmLicense=75126d45280348ca5f3bbc04df19f8af:be9d906311919f9d806ccecb76309903",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
