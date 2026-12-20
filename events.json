@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 07:12:22 PM BST",
-  "last_updated_iso": "2026-12-20T13:12:22.048Z",
+  "last_updated": "20 Dec 2026, 07:13:37 PM BST",
+  "last_updated_iso": "2026-12-20T13:13:37.369Z",
   "total_events": 106,
   "events": [
     {
@@ -997,6 +997,13 @@
         {
           "name": "ESPN DEPORTES - AQ",
           "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxfoooobra/out/v1/8b97f58300ae4ffeb0e3330b3b223bbe/cenc.mpd?|drmScheme=clearkey&drmLicense=6cbfdcc1f1b891383d1b4799b2e855ae:b77e9ec06fc019d88fc04f66fba940e1",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
