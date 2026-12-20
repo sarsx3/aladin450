@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 11:08:42 PM BST",
-  "last_updated_iso": "2026-12-20T17:08:42.784Z",
+  "last_updated": "20 Dec 2026, 11:09:16 PM BST",
+  "last_updated_iso": "2026-12-20T17:09:16.728Z",
   "total_events": 89,
   "events": [
     {
@@ -690,6 +690,27 @@
         {
           "name": "Server - 6",
           "url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=1489fb21dd904ed239408ba81648755f&txTime=6b281f2b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PARAMOUNT+ FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/slybd0cgoc/out/v1/0ac06a27b8ee4c69bcdf59e9556a799b/cenc.mpd?|drmScheme=clearkey&drmLicense=44807c3d2fe083c01b930f6c85657ddc:be15c8eef0bc85fbb507f9740755920c",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FUBO SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1hrsvp6jgb/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd?|drmScheme=clearkey&drmLicense=37711c29962ea285756da13d8abcc6e6:5dcb88bce800bee473a6535671c9c6c0",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN ITALIA FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd?|drmScheme=clearkey&drmLicense=11ff95ee0cbc2fd71b19cf89bf6c5b01:5fd9cb0884e33a300023e68293e12876",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
