@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 09:05:21 PM BST",
-  "last_updated_iso": "2026-12-20T15:05:21.613Z",
+  "last_updated": "20 Dec 2026, 09:07:20 PM BST",
+  "last_updated_iso": "2026-12-20T15:07:20.374Z",
   "total_events": 97,
   "events": [
     {
@@ -10,8 +10,8 @@
       "league": "Football | Friendly Game",
       "team1": "Boca Juniors Legends",
       "team2": "Tevez Friends",
-      "logo1": "",
-      "logo2": "",
+      "logo1": "https://img.sofascore.com/api/v1/team/3202/image",
+      "logo2": "https://sportshype.xyz/sportshype/uploads/20261220_150454_f95ee99c.jpg",
       "leagueLogo": "",
       "isHot": false,
       "visibility": "unpublic",
