@@ -1,6 +1,6 @@
 {
-  "last_updated": "21 Dec 2026, 12:57:16 AM BST",
-  "last_updated_iso": "2026-12-20T18:57:16.894Z",
+  "last_updated": "21 Dec 2026, 12:58:18 AM BST",
+  "last_updated_iso": "2026-12-20T18:58:18.532Z",
   "total_events": 81,
   "events": [
     {
@@ -855,6 +855,20 @@
           "name": "Server - 2",
           "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-11.flv?auth_key=3000001797787421-0-0-de7e043cbcbc895351431a17acdf1203",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SportDigital Fussball",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.50/hls/I666QQQQQAAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
