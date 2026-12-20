@@ -1,6 +1,6 @@
 {
-  "last_updated": "21 Dec 2026, 03:15:25 AM BST",
-  "last_updated_iso": "2026-12-20T21:15:25.634Z",
+  "last_updated": "21 Dec 2026, 03:16:18 AM BST",
+  "last_updated_iso": "2026-12-20T21:16:18.076Z",
   "total_events": 151,
   "events": [
     {
@@ -15,7 +15,22 @@
       "leagueLogo": "",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live200.kravonstreamdelivery.com/live/channel10.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2686.quazrixlivedelivery.com/livecdn/channel-10.flv?auth_key=3000001797798039-0-0-84fa190b62c2dfd89c058804074e5776",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "3942",
