@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 07:22:20 PM BST",
-  "last_updated_iso": "2026-12-20T13:22:20.378Z",
+  "last_updated": "20 Dec 2026, 07:23:17 PM BST",
+  "last_updated_iso": "2026-12-20T13:23:17.234Z",
   "total_events": 106,
   "events": [
     {
@@ -786,6 +786,34 @@
           "name": "Server - 1",
           "url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=4b3207e1714adf237bbc4d5af16e256a&wsABSTime=1797812658",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - (eng)",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797815228~acl=/*~id=19365322806896082755295198012947~hmac=4f4cfc44135a7e383caa0f2c755f0570d6aadcccfb36f369d82707a0466a314e",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - (hin)",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797815228~acl=/*~id=19365322806896082755295198012947~hmac=4f4cfc44135a7e383caa0f2c755f0570d6aadcccfb36f369d82707a0466a314e",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - (mal)",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797815228~acl=/*~id=19365322806896082755295198012947~hmac=4f4cfc44135a7e383caa0f2c755f0570d6aadcccfb36f369d82707a0466a314e",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "http://193.47.62.50/hls/YFFFAAAQQQA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
