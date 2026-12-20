@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 10:39:18 PM BST",
-  "last_updated_iso": "2026-12-20T16:39:18.868Z",
+  "last_updated": "20 Dec 2026, 10:40:26 PM BST",
+  "last_updated_iso": "2026-12-20T16:40:26.947Z",
   "total_events": 89,
   "events": [
     {
@@ -570,6 +570,20 @@
           "name": "Server - 14",
           "url": "https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1797773171-0-0-dab97f710dc162d40ef2ed0b0ca37e1c",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FUBO SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd?|drmScheme=clearkey&drmLicense=166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787605-0-0-02c08f05dc91ccd2f4bbafd5abcd9bab&token=e22d7fe37c344caf&device=4&platform=rrty",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
