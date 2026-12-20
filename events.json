@@ -1,6 +1,6 @@
 {
-  "last_updated": "20 Dec 2026, 02:19:22 PM BST",
-  "last_updated_iso": "2026-12-20T08:19:22.181Z",
+  "last_updated": "20 Dec 2026, 02:20:30 PM BST",
+  "last_updated_iso": "2026-12-20T08:20:30.836Z",
   "total_events": 109,
   "events": [
     {
@@ -821,6 +821,13 @@
           "name": "willow - alt",
           "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd?|drmScheme=clearkey&drmLicense=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
