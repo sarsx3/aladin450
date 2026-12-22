@@ -1,6 +1,6 @@
 {
-  "last_updated": "22 Dec 2026, 03:07:21 PM BST",
-  "last_updated_iso": "2026-12-22T09:07:21.257Z",
+  "last_updated": "22 Dec 2026, 03:08:17 PM BST",
+  "last_updated_iso": "2026-12-22T09:08:17.960Z",
   "total_events": 134,
   "events": [
     {
@@ -34,14 +34,14 @@
     {
       "id": "4122",
       "date": "22/12/2026",
-      "time": "8:00 PM",
+      "time": "3:17 PM",
       "league": "Football | Indian Super League",
       "team1": "Goa",
       "team2": "Mohun Bagan",
       "logo1": "https://img.sofascore.com/api/v1/team/174594/image",
       "logo2": "https://img.sofascore.com/api/v1/team/370834/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
+      "isHot": true,
       "visibility": "public",
       "streams": []
     },
