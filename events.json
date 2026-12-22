@@ -1,6 +1,6 @@
 {
-  "last_updated": "22 Dec 2026, 05:47:19 PM BST",
-  "last_updated_iso": "2026-12-22T11:47:19.771Z",
+  "last_updated": "22 Dec 2026, 05:48:23 PM BST",
+  "last_updated_iso": "2026-12-22T11:48:23.167Z",
   "total_events": 134,
   "events": [
     {
@@ -192,7 +192,22 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/team/287712/image",
       "isHot": true,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd?|drmScheme=clearkey&drmLicense=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd?|drmScheme=clearkey&drmLicense=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "4132",
