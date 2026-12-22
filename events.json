@@ -1,6 +1,6 @@
 {
-  "last_updated": "23 Dec 2026, 04:29:17 AM BST",
-  "last_updated_iso": "2026-12-22T22:29:17.966Z",
+  "last_updated": "23 Dec 2026, 04:30:35 AM BST",
+  "last_updated_iso": "2026-12-22T22:30:35.316Z",
   "total_events": 125,
   "events": [
     {
@@ -315,6 +315,13 @@
         {
           "name": "sonyliv - alt",
           "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd?|drmScheme=clearkey&drmLicense=728e8be7d3992774a0e9a750ebdc8d25:d9e0147519e69f5c2f6f2c95c9a692f8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - (bd)",
+          "url": "https://sonydaimenew.akamaized.net/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798028049~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=07cbcff4f5412c44e2392e635a34f5b231d2beb14198375d913d0d2e5ffa5372",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
