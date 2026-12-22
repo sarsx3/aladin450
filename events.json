@@ -1,6 +1,6 @@
 {
-  "last_updated": "22 Dec 2026, 02:58:29 PM BST",
-  "last_updated_iso": "2026-12-22T08:58:29.160Z",
+  "last_updated": "22 Dec 2026, 02:59:36 PM BST",
+  "last_updated_iso": "2026-12-22T08:59:36.877Z",
   "total_events": 134,
   "events": [
     {
@@ -27,7 +27,7 @@
       "logo1": "https://img.sofascore.com/api/v1/team/118670/image",
       "logo2": "https://img.sofascore.com/api/v1/team/230661/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": true,
+      "isHot": false,
       "visibility": "public",
       "streams": []
     },
