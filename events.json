@@ -1,6 +1,6 @@
 {
-  "last_updated": "22 Dec 2026, 12:36:20 PM BST",
-  "last_updated_iso": "2026-12-22T06:36:20.732Z",
+  "last_updated": "22 Dec 2026, 12:37:17 PM BST",
+  "last_updated_iso": "2026-12-22T06:37:17.821Z",
   "total_events": 134,
   "events": [
     {
@@ -99,7 +99,15 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "fancode - Aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "4131",
