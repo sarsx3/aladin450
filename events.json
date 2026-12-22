@@ -1,6 +1,6 @@
 {
-  "last_updated": "22 Dec 2026, 09:11:18 PM BST",
-  "last_updated_iso": "2026-12-22T15:11:18.886Z",
+  "last_updated": "22 Dec 2026, 09:12:20 PM BST",
+  "last_updated_iso": "2026-12-22T15:12:20.453Z",
   "total_events": 130,
   "events": [
     {
@@ -72,7 +72,29 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2120/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel23.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001797949313-0-0-5feac098ba6bb0a2da823bc2990ba16d",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.55/hls/CRRRAAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "4131",
