@@ -1,6 +1,6 @@
 {
-  "last_updated": "22 Dec 2026, 05:16:18 PM BST",
-  "last_updated_iso": "2026-12-22T11:16:18.235Z",
+  "last_updated": "22 Dec 2026, 05:17:20 PM BST",
+  "last_updated_iso": "2026-12-22T11:17:20.777Z",
   "total_events": 134,
   "events": [
     {
@@ -29,7 +29,36 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd?|drmScheme=clearkey&drmLicense=b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd?|drmScheme=clearkey&drmLicense=b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001797934810-0-0-36861734b5504227d1b8d5d9b0e8d26e",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "4122",
