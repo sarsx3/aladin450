@@ -1,6 +1,6 @@
 {
-  "last_updated": "23 Dec 2026, 05:27:32 PM BST",
-  "last_updated_iso": "2026-12-23T11:27:32.493Z",
+  "last_updated": "23 Dec 2026, 05:28:20 PM BST",
+  "last_updated_iso": "2026-12-23T11:28:20.534Z",
   "total_events": 135,
   "events": [
     {
@@ -26,6 +26,34 @@
         {
           "name": "t sports hd",
           "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "t sports - aq",
+          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "t sports (1080p)",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 1",
+          "url": "http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=t_sports_fhd&sm=.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "http://103.16.24.4:8083/19.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
