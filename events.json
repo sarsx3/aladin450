@@ -1,6 +1,6 @@
 {
-  "last_updated": "23 Dec 2026, 04:37:17 PM BST",
-  "last_updated_iso": "2026-12-23T10:37:17.456Z",
+  "last_updated": "23 Dec 2026, 04:38:19 PM BST",
+  "last_updated_iso": "2026-12-23T10:38:19.670Z",
   "total_events": 135,
   "events": [
     {
@@ -15,7 +15,15 @@
       "leagueLogo": "https://sportshype.xyz/sportshype/d3.png",
       "isHot": false,
       "visibility": "unpublic",
-      "streams": []
+      "streams": [
+        {
+          "name": "t sports hd",
+          "url": "https://ziaulislam.linkpc.net/stream.php?t=IzbzfYWL9j276aQNAF_LguqBymjNvS_42IF1JZhGu-9V48sEqPoIFsaJoIJKI53s_BLG6eiiu_F2UqH_u8VUMF7kLMXPc6JJHT5i229meM0fUL1yKpWu6XkWgcRkF4WZLCFu00m00NWxOVgn-PN7-8fBOViN4FlyoCo4yN2az8gcsWDSrZEOJnfiNuwtrozawZO2gf99QbE2_2vAS616svw1aB2SxNkEOzIklCM7YuwEwtYvMtb7HR60ynrIksga9w",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "2",
