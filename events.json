@@ -1,6 +1,6 @@
 {
-  "last_updated": "23 Dec 2026, 06:23:18 PM BST",
-  "last_updated_iso": "2026-12-23T12:23:18.460Z",
+  "last_updated": "23 Dec 2026, 06:24:19 PM BST",
+  "last_updated_iso": "2026-12-23T12:24:19.801Z",
   "total_events": 133,
   "events": [
     {
@@ -54,6 +54,13 @@
         {
           "name": "Server - 2",
           "url": "http://103.16.24.4:8083/19.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "I screen - aq",
+          "url": "https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8|Referer=https://iscreen.com.bd/stavlesports/asraful",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
