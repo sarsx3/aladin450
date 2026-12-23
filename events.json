@@ -1,7 +1,7 @@
 {
-  "last_updated": "23 Dec 2026, 11:27:17 AM BST",
-  "last_updated_iso": "2026-12-23T05:27:17.733Z",
-  "total_events": 123,
+  "last_updated": "23 Dec 2026, 11:28:19 AM BST",
+  "last_updated_iso": "2026-12-23T05:28:19.456Z",
+  "total_events": 124,
   "events": [
     {
       "id": "1",
@@ -13,6 +13,20 @@
       "logo1": "https://sportshype.xyz/sportshype/d3.png",
       "logo2": "https://sportshype.xyz/sportshype/d3.png",
       "leagueLogo": "https://sportshype.xyz/sportshype/d3.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": []
+    },
+    {
+      "id": "2",
+      "date": "23/12/2026",
+      "time": "10:00 PM",
+      "league": "Football | Saudi Super Cup",
+      "team1": "Al-Ahli",
+      "team2": "Al-Nassr",
+      "logo1": "https://img.sofascore.com/api/v1/team/34469/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/23400/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image",
       "isHot": false,
       "visibility": "unpublic",
       "streams": []
