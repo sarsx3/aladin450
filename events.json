@@ -1,8 +1,22 @@
 {
-  "last_updated": "23 Dec 2026, 10:15:28 AM BST",
-  "last_updated_iso": "2026-12-23T04:15:28.101Z",
-  "total_events": 123,
+  "last_updated": "23 Dec 2026, 10:16:21 AM BST",
+  "last_updated_iso": "2026-12-23T04:16:21.867Z",
+  "total_events": 124,
   "events": [
+    {
+      "id": "1",
+      "date": "23/12/2026",
+      "time": "6:30 PM",
+      "league": "Cricket | D3 T20 Trophy",
+      "team1": "D3 T20",
+      "team2": "D3 T20",
+      "logo1": "https://sportshype.xyz/sportshype/uploads/20261223_041041_fc9e8eab.jpg",
+      "logo2": "https://sportshype.xyz/sportshype/uploads/20261223_041041_fc9e8eab.jpg",
+      "leagueLogo": "https://sportshype.xyz/sportshype/uploads/20261223_041041_fc9e8eab.jpg",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": []
+    },
     {
       "id": "50",
       "date": "19/01/2027",
