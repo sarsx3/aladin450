@@ -1,7 +1,7 @@
 {
-  "last_updated": "24 Dec 2026, 12:12:43 AM BST",
-  "last_updated_iso": "2026-12-23T18:12:43.335Z",
-  "total_events": 127,
+  "last_updated": "24 Dec 2026, 12:13:17 AM BST",
+  "last_updated_iso": "2026-12-23T18:13:17.551Z",
+  "total_events": 126,
   "events": [
     {
       "id": "1",
@@ -1817,42 +1817,6 @@
       "isHot": false,
       "visibility": "public",
       "streams": []
-    },
-    {
-      "id": "4264",
-      "date": "23/12/2026",
-      "time": "10:00 PM",
-      "league": "Football | Turkish Cup",
-      "team1": "Alanyaspor",
-      "team2": "1461 Trabzon",
-      "logo1": "https://img.sofascore.com/api/v1/team/6362/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/297098/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel6.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798031979-0-0-9c9cd490b96e57943bef4b154e67a20a",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
     },
     {
       "id": "4265",
