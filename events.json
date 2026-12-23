@@ -1,7 +1,7 @@
 {
-  "last_updated": "24 Dec 2026, 01:58:21 AM BST",
-  "last_updated_iso": "2026-12-23T19:58:21.316Z",
-  "total_events": 125,
+  "last_updated": "24 Dec 2026, 01:59:16 AM BST",
+  "last_updated_iso": "2026-12-23T19:59:16.602Z",
+  "total_events": 124,
   "events": [
     {
       "id": "1",
@@ -1718,77 +1718,6 @@
       "isHot": false,
       "visibility": "public",
       "streams": []
-    },
-    {
-      "id": "4265",
-      "date": "23/12/2026",
-      "time": "11:30 PM",
-      "league": "Football | Turkish Cup",
-      "team1": "Galatasaray",
-      "team2": "Muş Spor",
-      "logo1": "https://img.sofascore.com/api/v1/team/3061/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/422063/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "SPORTDIGITAL FUSSBALL AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 1",
-          "url": "https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=de659750cb5bb723d5b8be6ae953acf5&wsABSTime=1798075254",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel18.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798032064-0-0-8137e10b8a3b69cb1cf6866a685db84d",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 4",
-          "url": "https://pull.niues.live/live/stream-630744_lhd.m3u8?auth_key=1798033152-0-0-7ebbe615292e5004865da851a5941550",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 5",
-          "url": "https://pull.niues.live/live/stream-291277_lhd.m3u8?auth_key=1798033091-0-0-e220cd7e138545a7d58ff0a5d90bbaf2",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 6",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel18.m3u8",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 7",
-          "url": "http://193.47.62.55/hls/sjjj.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
     },
     {
       "id": "4266",
