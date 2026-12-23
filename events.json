@@ -1,6 +1,6 @@
 {
-  "last_updated": "23 Dec 2026, 07:27:16 PM BST",
-  "last_updated_iso": "2026-12-23T13:27:16.730Z",
+  "last_updated": "23 Dec 2026, 07:28:19 PM BST",
+  "last_updated_iso": "2026-12-23T13:28:19.966Z",
   "total_events": 133,
   "events": [
     {
@@ -1910,7 +1910,22 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798032096-0-0-bfd9599eb745590fb0c860492fcbe320",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "4264",
