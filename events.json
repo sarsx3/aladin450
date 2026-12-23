@@ -1,6 +1,6 @@
 {
-  "last_updated": "23 Dec 2026, 05:59:16 PM BST",
-  "last_updated_iso": "2026-12-23T11:59:16.037Z",
+  "last_updated": "23 Dec 2026, 06:00:41 PM BST",
+  "last_updated_iso": "2026-12-23T12:00:41.409Z",
   "total_events": 135,
   "events": [
     {
@@ -14,7 +14,7 @@
       "logo2": "https://sportshype.xyz/sportshype/d3.png",
       "leagueLogo": "https://sportshype.xyz/sportshype/d3.png",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": [
         {
           "name": "t sports hd",
@@ -71,7 +71,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/23400/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     },
     {
@@ -1865,7 +1865,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/7802/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": [
         {
           "name": "Server - 1",
@@ -1908,7 +1908,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/3053/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": [
         {
           "name": "SportDigital FussBall",
@@ -1944,7 +1944,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/3063/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     },
     {
@@ -1958,7 +1958,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/3064/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     },
     {
@@ -1972,7 +1972,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/297098/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     },
     {
@@ -1986,7 +1986,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/422063/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     },
     {
@@ -2000,7 +2000,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/37687/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     },
     {
@@ -2014,7 +2014,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/3065/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     },
     {
@@ -2028,7 +2028,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/77629/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     },
     {
@@ -2042,7 +2042,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/1080811/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     },
     {
@@ -2056,7 +2056,7 @@
       "logo2": "https://img.sofascore.com/api/v1/team/6364/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image",
       "isHot": false,
-      "visibility": "unpublic",
+      "visibility": "public",
       "streams": []
     }
   ]
