@@ -1,6 +1,6 @@
 {
-  "last_updated": "24 Dec 2026, 12:21:16 PM BST",
-  "last_updated_iso": "2026-12-24T06:21:16.878Z",
+  "last_updated": "24 Dec 2026, 12:22:37 PM BST",
+  "last_updated_iso": "2026-12-24T06:22:37.968Z",
   "total_events": 124,
   "events": [
     {
@@ -45,7 +45,7 @@
           "drm": ""
         },
         {
-          "name": "Server - 1",
+          "name": "Server - 3",
           "url": "http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=t_sports_fhd&sm=.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
@@ -61,6 +61,13 @@
         {
           "name": "I screen - aq",
           "url": "https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8|Referer=https://iscreen.com.bd/stavlesports/asraful",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://sadid.ziboplay.info/server/T-SPORTS-HD.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
