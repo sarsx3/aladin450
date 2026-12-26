@@ -1,6 +1,6 @@
 {
-  "last_updated": "27 Dec 2026, 02:11:19 AM BST",
-  "last_updated_iso": "2026-12-26T20:11:19.013Z",
+  "last_updated": "27 Dec 2026, 02:12:20 AM BST",
+  "last_updated_iso": "2026-12-26T20:12:20.281Z",
   "total_events": 82,
   "events": [
     {
@@ -349,7 +349,7 @@
           "drm": ""
         },
         {
-          "name": "Myco (bd)- AQ",
+          "name": "Myco (bd) - AQ",
           "url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO7/hls/index.m3u8",
           "referer": "https://myco.io/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
