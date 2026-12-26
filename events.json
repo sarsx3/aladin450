@@ -1,6 +1,6 @@
 {
-  "last_updated": "26 Dec 2026, 06:27:16 PM BST",
-  "last_updated_iso": "2026-12-26T12:27:16.585Z",
+  "last_updated": "26 Dec 2026, 06:28:18 PM BST",
+  "last_updated_iso": "2026-12-26T12:28:18.936Z",
   "total_events": 115,
   "events": [
     {
@@ -160,6 +160,13 @@
         {
           "name": "Server - 7",
           "url": "https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd?|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
