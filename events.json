@@ -1,6 +1,6 @@
 {
-  "last_updated": "26 Dec 2026, 06:44:34 PM BST",
-  "last_updated_iso": "2026-12-26T12:44:34.348Z",
+  "last_updated": "26 Dec 2026, 06:45:39 PM BST",
+  "last_updated_iso": "2026-12-26T12:45:39.823Z",
   "total_events": 115,
   "events": [
     {
@@ -311,6 +311,20 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "Paramount - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j3q9ojemm5/out/v1/f9e4e9a5bdb0421a92c4b6d0fa179ceb/cenc.mpd?|drmScheme=clearkey&drmLicense=7f6d4db792993d25518c8ef82acf786d:a1a94c12f958edad94fe7025e707ccc9",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798290575-0-0-6f4e55f69d98ea5e3c159cd6a023d011&token=cd07524bfdaff938&device=4&platform=rrty",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -345,6 +359,20 @@
           "name": "Server - 3",
           "url": "http://193.47.62.41/hls/F111AAAAQQQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Paramount - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzagxy80be/out/v1/eb6c7ad097144b529152576ff7077457/cenc.mpd?|drmScheme=clearkey&drmLicense=957c5dc5a71853cefbebc36c066c4acb:37ba19f7329c1f8a870b62f582eb1148",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798290575-0-0-df5dabc02faa6ebf7f9e1c6eae793b4c&token=b75c81dc6a6dfd4b&device=4&platform=rrty",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
