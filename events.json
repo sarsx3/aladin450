@@ -1,6 +1,6 @@
 {
-  "last_updated": "26 Dec 2026, 09:10:29 PM BST",
-  "last_updated_iso": "2026-12-26T15:10:29.346Z",
+  "last_updated": "26 Dec 2026, 09:11:15 PM BST",
+  "last_updated_iso": "2026-12-26T15:11:15.321Z",
   "total_events": 111,
   "events": [
     {
@@ -174,6 +174,27 @@
         {
           "name": "hd quality",
           "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558722_gqzm.m3u8?auth_key=1798297487-0-0-6ffa9132cc0b2e3520beab25bf6716a4&token=3f55d82f954ff476&device=4&platform=rrty",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeqazcoofp/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd?|drmScheme=clearkey&drmLicense=3d43caebbcf1955df3349a72ff957212:19633621b98109c42cdcf82f56ef3b25",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SKY SPORT DE",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "low quality",
+          "url": "http://193.47.62.59/hls/N333AAAA.m3u8",
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
