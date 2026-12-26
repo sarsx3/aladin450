@@ -1,7 +1,7 @@
 {
-  "last_updated": "26 Dec 2026, 10:10:43 PM BST",
-  "last_updated_iso": "2026-12-26T16:10:43.672Z",
-  "total_events": 111,
+  "last_updated": "26 Dec 2026, 10:11:35 PM BST",
+  "last_updated_iso": "2026-12-26T16:11:35.767Z",
+  "total_events": 110,
   "events": [
     {
       "id": "1",
@@ -1321,7 +1321,7 @@
     },
     {
       "id": "4176",
-      "date": "26/12/2026",
+      "date": "27/12/2026",
       "time": "2:00 PM",
       "league": "Cricket | ICC Test Championship",
       "team1": "South Africa",
@@ -1450,20 +1450,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/3011/image",
       "logo2": "https://img.sofascore.com/api/v1/team/3035/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
-    },
-    {
-      "id": "4186",
-      "date": "27/12/2026",
-      "time": "2:00 PM",
-      "league": "Cricket | ICC Test Championship",
-      "team1": "South Africa",
-      "team2": "England",
-      "logo1": "https://img.sofascore.com/api/v1/team/187747/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187757/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
       "isHot": false,
       "visibility": "public",
       "streams": []
