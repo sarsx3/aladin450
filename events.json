@@ -1,6 +1,6 @@
 {
-  "last_updated": "26 Dec 2026, 09:44:18 PM BST",
-  "last_updated_iso": "2026-12-26T15:44:18.826Z",
+  "last_updated": "26 Dec 2026, 09:45:32 PM BST",
+  "last_updated_iso": "2026-12-26T15:45:32.355Z",
   "total_events": 111,
   "events": [
     {
@@ -649,6 +649,13 @@
         {
           "name": "Server - 6",
           "url": "https://live1080.nyxelledgepipeline.com/live/channel22.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Paramount - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dyexo9ib30/out/v1/df95e8d911614b95a2ef6d0d9295c43c/cenc.mpd?|drmScheme=clearkey&drmLicense=18f0f873aee3e0816f0eb6f89ab568c8:65174435c327b22e4bf05f96a0a854b4",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
