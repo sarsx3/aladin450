@@ -1,7 +1,7 @@
 {
-  "last_updated": "27 Dec 2026, 09:37:15 PM BST",
-  "last_updated_iso": "2026-12-27T15:37:15.460Z",
-  "total_events": 80,
+  "last_updated": "27 Dec 2026, 09:38:18 PM BST",
+  "last_updated_iso": "2026-12-27T15:38:18.278Z",
+  "total_events": 79,
   "events": [
     {
       "id": "1",
@@ -73,20 +73,6 @@
           "drm": ""
         }
       ]
-    },
-    {
-      "id": "5",
-      "date": "27/12/2026",
-      "time": "9:30 PM",
-      "league": "Cricket | Afghanistan Premier League",
-      "team1": "APL",
-      "team2": "APL",
-      "logo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-      "logo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-      "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-      "isHot": false,
-      "visibility": "unpublic",
-      "streams": []
     },
     {
       "id": "50",
