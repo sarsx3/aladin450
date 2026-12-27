@@ -1,6 +1,6 @@
 {
-  "last_updated": "27 Dec 2026, 02:08:18 PM BST",
-  "last_updated_iso": "2026-12-27T08:08:18.846Z",
+  "last_updated": "27 Dec 2026, 02:09:15 PM BST",
+  "last_updated_iso": "2026-12-27T08:09:15.548Z",
   "total_events": 81,
   "events": [
     {
@@ -90,7 +90,7 @@
     },
     {
       "id": "4173",
-      "date": "27/12/2026",
+      "date": "28/12/2026",
       "time": "5:30 AM",
       "league": "Cricket | ICC Test Championship",
       "team1": "Australia",
@@ -204,6 +204,13 @@
           "name": "A SPORTS - AQ",
           "url": "https://live.msnetworks.net/a-sports/master.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
