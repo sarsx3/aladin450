@@ -1,6 +1,6 @@
 {
-  "last_updated": "28 Dec 2026, 12:42:17 AM BST",
-  "last_updated_iso": "2026-12-27T18:42:17.991Z",
+  "last_updated": "28 Dec 2026, 12:43:17 AM BST",
+  "last_updated_iso": "2026-12-27T18:43:17.605Z",
   "total_events": 73,
   "events": [
     {
@@ -337,6 +337,20 @@
         {
           "name": "Server - 11",
           "url": "https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1798389792-0-0-19a91fa4eae78f67bce2ec4b05a3319b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Sky Top Event- AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SKY SPORTS PL - AQ",
+          "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
