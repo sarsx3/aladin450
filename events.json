@@ -1,6 +1,6 @@
 {
-  "last_updated": "27 Dec 2026, 07:39:32 PM BST",
-  "last_updated_iso": "2026-12-27T13:39:32.919Z",
+  "last_updated": "27 Dec 2026, 07:40:26 PM BST",
+  "last_updated_iso": "2026-12-27T13:40:26.656Z",
   "total_events": 80,
   "events": [
     {
@@ -338,6 +338,20 @@
           "name": "Tapmad - (bd)",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd?|drmScheme=clearkey&drmLicense=df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd?|drmScheme=clearkey&drmLicense=df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
