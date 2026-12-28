@@ -1,7 +1,7 @@
 {
-  "last_updated": "28 Dec 2026, 01:49:19 PM BST",
-  "last_updated_iso": "2026-12-28T07:49:19.037Z",
-  "total_events": 72,
+  "last_updated": "28 Dec 2026, 01:50:28 PM BST",
+  "last_updated_iso": "2026-12-28T07:50:28.512Z",
+  "total_events": 71,
   "events": [
     {
       "id": "1",
@@ -97,7 +97,7 @@
     },
     {
       "id": "4173",
-      "date": "28/12/2026",
+      "date": "29/12/2026",
       "time": "5:30 AM",
       "league": "Cricket | ICC Test Championship",
       "team1": "Australia",
@@ -458,20 +458,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/37082/image",
       "logo2": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/8652",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/971/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
-    },
-    {
-      "id": "4205",
-      "date": "29/12/2026",
-      "time": "5:30 AM",
-      "league": "Cricket | ICC Test Championship",
-      "team1": "Australia",
-      "team2": "New Zealand",
-      "logo1": "https://img.sofascore.com/api/v1/team/187746/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187755/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
       "isHot": false,
       "visibility": "public",
       "streams": []
