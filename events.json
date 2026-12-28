@@ -1,12 +1,12 @@
 {
-  "last_updated": "28 Dec 2026, 10:39:21 PM BST",
-  "last_updated_iso": "2026-12-28T16:39:21.524Z",
-  "total_events": 68,
+  "last_updated": "28 Dec 2026, 10:40:29 PM BST",
+  "last_updated_iso": "2026-12-28T16:40:29.480Z",
+  "total_events": 67,
   "events": [
     {
       "id": "1",
       "date": "28/12/2026",
-      "time": "6:00 PM",
+      "time": "12:30 PM",
       "league": "Cricket | D3 T20 Trophy",
       "team1": "D3 T20",
       "team2": "D3 T20",
@@ -175,7 +175,7 @@
     },
     {
       "id": "4176",
-      "date": "28/12/2026",
+      "date": "29/12/2026",
       "time": "2:00 PM",
       "league": "Cricket | ICC Test Championship",
       "team1": "South Africa",
@@ -430,20 +430,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/37082/image",
       "logo2": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/8652",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/971/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
-    },
-    {
-      "id": "4206",
-      "date": "29/12/2026",
-      "time": "2:00 PM",
-      "league": "Cricket | ICC Test Championship",
-      "team1": "South Africa",
-      "team2": "England",
-      "logo1": "https://img.sofascore.com/api/v1/team/187747/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187757/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
       "isHot": false,
       "visibility": "public",
       "streams": []
