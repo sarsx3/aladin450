@@ -1,6 +1,6 @@
 {
-  "last_updated": "28 Dec 2026, 11:46:21 AM BST",
-  "last_updated_iso": "2026-12-28T05:46:21.037Z",
+  "last_updated": "28 Dec 2026, 11:47:18 AM BST",
+  "last_updated_iso": "2026-12-28T05:47:18.259Z",
   "total_events": 72,
   "events": [
     {
@@ -38,7 +38,7 @@
           "drm": ""
         },
         {
-          "name": "t sports (1080p)",
+          "name": "t sports hd",
           "url": "http://103.209.196.22:84/feed1001/index.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
