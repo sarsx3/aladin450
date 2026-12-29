@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Dec 2026, 02:11:33 AM BST",
-  "last_updated_iso": "2026-12-29T20:11:33.240Z",
+  "last_updated": "30 Dec 2026, 02:12:21 AM BST",
+  "last_updated_iso": "2026-12-29T20:12:21.122Z",
   "total_events": 53,
   "events": [
     {
@@ -351,6 +351,13 @@
         {
           "name": "peacock - aq",
           "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zfcylopn9q/out/v1/56b894523e884207945a98a130704f6e/cenc.mpd|drmScheme=clearkey&drmLicense=a322795ed05d3f7b1dfc8a4edddf3126:266caa1ca091475595a0e69cb89a4411",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sky sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd|drmScheme=clearkey&drmLicense=91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
