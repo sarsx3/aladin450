@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Dec 2026, 02:12:21 AM BST",
-  "last_updated_iso": "2026-12-29T20:12:21.122Z",
+  "last_updated": "30 Dec 2026, 02:13:19 AM BST",
+  "last_updated_iso": "2026-12-29T20:13:19.195Z",
   "total_events": 53,
   "events": [
     {
@@ -259,6 +259,20 @@
         {
           "name": "Server - 9",
           "url": "https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1798566372-0-0-610fbb2835bc01fd257c7ad30eb3aa02",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "peacock - aq",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sakrnmxfws/out/v1/cbb68acc9f204b1985e23c377222f6ca/cenc.mpd|drmScheme=clearkey&drmLicense=a3fa8b66d7841394e5ecf04fab482888:70c78f1dfb584ec879be46a0865ab6f2",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sky sports de - aq",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ri3cdtjnty/out/v1/9943963ec09345729e74ce5bc99ea9d3/cenc.mpd|drmScheme=clearkey&drmLicense=771d1d345a504f1d0a378309cd9384de:d08c913e82db06c83b1e3e7fd3263a77",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
