@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Dec 2026, 02:00:44 PM BST",
-  "last_updated_iso": "2026-12-29T08:00:44.264Z",
+  "last_updated": "29 Dec 2026, 02:01:18 PM BST",
+  "last_updated_iso": "2026-12-29T08:01:18.216Z",
   "total_events": 63,
   "events": [
     {
@@ -365,6 +365,20 @@
         {
           "name": "euro sports - aq",
           "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "PTV SPORTS - AQ",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "TEN SPORTS - AQ",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
