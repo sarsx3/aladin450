@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Dec 2026, 01:56:21 PM BST",
-  "last_updated_iso": "2026-12-29T07:56:21.368Z",
+  "last_updated": "29 Dec 2026, 01:58:18 PM BST",
+  "last_updated_iso": "2026-12-29T07:58:18.889Z",
   "total_events": 63,
   "events": [
     {
@@ -361,7 +361,15 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "euro sports - aq",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "4208",
