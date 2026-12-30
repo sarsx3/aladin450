@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Dec 2026, 06:12:20 PM BST",
-  "last_updated_iso": "2026-12-30T12:12:20.086Z",
+  "last_updated": "30 Dec 2026, 06:13:18 PM BST",
+  "last_updated_iso": "2026-12-30T12:13:18.537Z",
   "total_events": 113,
   "events": [
     {
@@ -157,7 +157,36 @@
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2120/image",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel19.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798629666-0-0-d7243f5a864538fbbba623278dc8ffcb",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://pull.niur.live/live/stream-321443_lhd.m3u8?txSecret=0c5ed6bfffe0add7b7443fea776bed79&txTime=6b351c04",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://live1.zelvarmediatransit.com/live/channel5/playlist.m3u8?wsSecret=2ca612013cce0ef6bc87826d23eb9f3e&wsABSTime=1798647881",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "4240",
