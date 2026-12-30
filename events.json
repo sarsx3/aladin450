@@ -1,6 +1,6 @@
 {
-  "last_updated": "31 Dec 2026, 02:35:24 AM BST",
-  "last_updated_iso": "2026-12-30T20:35:24.611Z",
+  "last_updated": "31 Dec 2026, 02:36:18 AM BST",
+  "last_updated_iso": "2026-12-30T20:36:18.845Z",
   "total_events": 105,
   "events": [
     {
@@ -698,6 +698,13 @@
         {
           "name": "Server - 11",
           "url": "https://pull.niues.live/live/stream-304148_lhd.m3u8?auth_key=1798660332-0-0-b179444f51969a5e82c768691e5d6fe6",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
