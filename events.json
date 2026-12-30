@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Dec 2026, 09:48:22 PM BST",
-  "last_updated_iso": "2026-12-30T15:48:22.778Z",
+  "last_updated": "30 Dec 2026, 09:49:19 PM BST",
+  "last_updated_iso": "2026-12-30T15:49:19.985Z",
   "total_events": 108,
   "events": [
     {
@@ -176,6 +176,13 @@
           "name": "Server - 2",
           "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798640371-0-0-15c4e521cf5546168d5a2b257a492daa",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.41/hls/JJ777AA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
