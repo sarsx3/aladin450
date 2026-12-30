@@ -1,7 +1,7 @@
 {
-  "last_updated": "30 Dec 2026, 09:10:28 PM BST",
-  "last_updated_iso": "2026-12-30T15:10:28.260Z",
-  "total_events": 111,
+  "last_updated": "30 Dec 2026, 09:11:32 PM BST",
+  "last_updated_iso": "2026-12-30T15:11:32.162Z",
+  "total_events": 108,
   "events": [
     {
       "id": "1",
@@ -96,49 +96,6 @@
       "streams": []
     },
     {
-      "id": "4239",
-      "date": "30/12/2026",
-      "time": "6:40 PM",
-      "league": "Football | First Division (Saudi Arabia)",
-      "team1": "Damac",
-      "team2": "Al Jabalain",
-      "logo1": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v4/Competitors/24241",
-      "logo2": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/28905",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2120/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel19.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798629666-0-0-d7243f5a864538fbbba623278dc8ffcb",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "https://pull.niur.live/live/stream-321443_lhd.m3u8?txSecret=0c5ed6bfffe0add7b7443fea776bed79&txTime=6b351c04",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 4",
-          "url": "https://live1.zelvarmediatransit.com/live/channel5/playlist.m3u8?wsSecret=2ca612013cce0ef6bc87826d23eb9f3e&wsABSTime=1798647881",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
       "id": "4240",
       "date": "30/12/2026",
       "time": "8:40 PM",
@@ -183,71 +140,6 @@
           "name": "Server - 5",
           "url": "https://live1080.nyxelledgepipeline.com/live/channel4.m3u8",
           "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
-      "id": "4241",
-      "date": "30/12/2026",
-      "time": "6:55 PM",
-      "league": "Football | UAE Pro League",
-      "team1": "Al-Wahda",
-      "team2": "Hatta Club",
-      "logo1": "https://img.sofascore.com/api/v1/team/264115/image",
-      "logo2": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/11135",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/971/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=187ced650ec366b9eb826fc2d5f9a35f&wsABSTime=1798672778",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "http://193.47.62.41/hls/JJ777A.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
-      "id": "4242",
-      "date": "30/12/2026",
-      "time": "6:55 PM",
-      "league": "Football | UAE Pro League",
-      "team1": "Shabab Al Ahly",
-      "team2": "Al Ittihad Kalba",
-      "logo1": "https://img.sofascore.com/api/v1/team/264111/image",
-      "logo2": "https://imagecache.365scores.com/image/upload/f_png,w_34,h_34,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v4/Competitors/8355",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/971/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001798629866-0-0-1badc58c13349f1bc5c342a4c6d04d58",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.41/hls/JJ777AA.m3u8",
-          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
