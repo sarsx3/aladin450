@@ -1,6 +1,6 @@
 {
-  "last_updated": "30 Dec 2026, 06:21:23 PM BST",
-  "last_updated_iso": "2026-12-30T12:21:23.836Z",
+  "last_updated": "30 Dec 2026, 06:22:18 PM BST",
+  "last_updated_iso": "2026-12-30T12:22:18.692Z",
   "total_events": 113,
   "events": [
     {
@@ -140,6 +140,13 @@
           "name": "Server - 5",
           "url": "https://live1080.nyxelledgepipeline.com/live/channel24.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 6",
+          "url": "http://193.47.62.41/hls/JJ777AAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
