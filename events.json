@@ -1,6 +1,6 @@
 {
-  "last_updated": "31 Dec 2026, 01:51:17 AM BST",
-  "last_updated_iso": "2026-12-30T19:51:17.300Z",
+  "last_updated": "31 Dec 2026, 01:52:19 AM BST",
+  "last_updated_iso": "2026-12-30T19:52:19.482Z",
   "total_events": 105,
   "events": [
     {
@@ -500,6 +500,13 @@
         {
           "name": "fubo sports - aq",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd?|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd|drmScheme=clearkey&drmLicense=75237e560e9392f5e515f6b002443789:2bb293a9e3f093500afa778031b6ddab",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
