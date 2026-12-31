@@ -1,6 +1,6 @@
 {
-  "last_updated": "31 Dec 2026, 03:23:17 PM BST",
-  "last_updated_iso": "2026-12-31T09:23:17.645Z",
+  "last_updated": "31 Dec 2026, 03:24:19 PM BST",
+  "last_updated_iso": "2026-12-31T09:24:19.871Z",
   "total_events": 97,
   "events": [
     {
@@ -114,7 +114,22 @@
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
       "isHot": false,
       "visibility": "public",
-      "streams": []
+      "streams": [
+        {
+          "name": "moni",
+          "url": "k,gyyuhtyu",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "jara",
+          "url": "tghjuh",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ]
     },
     {
       "id": "4257",
