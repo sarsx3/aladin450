@@ -1,6 +1,6 @@
 {
-  "last_updated": "31 Dec 2026, 03:34:14 PM BST",
-  "last_updated_iso": "2026-12-31T09:34:14.647Z",
+  "last_updated": "31 Dec 2026, 03:35:32 PM BST",
+  "last_updated_iso": "2026-12-31T09:35:32.043Z",
   "total_events": 97,
   "events": [
     {
@@ -133,6 +133,13 @@
           "name": "tanzila",
           "url": "hyhtyh",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "jara",
+          "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=6a118c8dfdb4be2c534fba9cbbe6984d&wsABSTime=1798751955",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
