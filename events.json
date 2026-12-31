@@ -1,7 +1,7 @@
 {
-  "last_updated": "31 Dec 2026, 11:35:22 PM BST",
-  "last_updated_iso": "2026-12-31T17:35:22.101Z",
-  "total_events": 95,
+  "last_updated": "31 Dec 2026, 11:36:16 PM BST",
+  "last_updated_iso": "2026-12-31T17:36:16.628Z",
+  "total_events": 94,
   "events": [
     {
       "id": "1",
@@ -101,63 +101,6 @@
       "isHot": false,
       "visibility": "public",
       "streams": []
-    },
-    {
-      "id": "4257",
-      "date": "31/12/2026",
-      "time": "9:10 PM",
-      "league": "Football | Saudi League",
-      "team1": "Al-Kholood",
-      "team2": "Al Hazm",
-      "logo1": "https://img.sofascore.com/api/v1/team/269199/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/168086/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel18.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798726760-0-0-15129cabf39a4fbb58789275f71ae638",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1798733352-0-0-0e287707bb16ac8a49f988380b8b4372",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 4",
-          "url": "https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1798733352-0-0-d7c9a6e91942db2033a64802ae378c0f",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 6",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live2.zktsva.app/live/304565.m3u8",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
     },
     {
       "id": "4258",
