@@ -1,12 +1,40 @@
 {
-  "last_updated": "01 Jan 2027, 11:01:15 PM BST",
-  "last_updated_iso": "2027-01-01T17:01:15.467Z",
+  "last_updated": "01 Jan 2027, 11:02:15 PM BST",
+  "last_updated_iso": "2027-01-01T17:02:15.424Z",
   "total_events": 128,
   "events": [
     {
+      "id": "4326",
+      "date": "02/01/2027",
+      "time": "2:15 PM",
+      "league": "Cricket | Big Bash League",
+      "team1": "Sydney Thunder",
+      "team2": "Perth Scorchers",
+      "logo1": "https://img.sofascore.com/api/v1/team/187758/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/187735/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": []
+    },
+    {
+      "id": "4338",
+      "date": "03/01/2027",
+      "time": "1:45 AM",
+      "league": "Football | Serie A",
+      "team1": "Monza",
+      "team2": "AC Milan",
+      "logo1": "https://img.sofascore.com/api/v1/team/2729/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2692/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": []
+    },
+    {
       "id": "1",
-      "date": "01/01/2027",
-      "time": "6:45 PM",
+      "date": "03/01/2027",
+      "time": "12:30 PM",
       "league": "Cricket | D3 T20 Trophy",
       "team1": "D3 T20",
       "team2": "D3 T20",
@@ -1224,20 +1252,6 @@
       "streams": []
     },
     {
-      "id": "4326",
-      "date": "02/01/2027",
-      "time": "2:15 PM",
-      "league": "Cricket | Big Bash League",
-      "team1": "Sydney Thunder",
-      "team2": "Perth Scorchers",
-      "logo1": "https://img.sofascore.com/api/v1/team/187758/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187735/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
-    },
-    {
       "id": "4310",
       "date": "02/01/2027",
       "time": "5:30 PM",
@@ -1611,20 +1625,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2831/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2854/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v2/Competitions/light/12",
-      "isHot": false,
-      "visibility": "public",
-      "streams": []
-    },
-    {
-      "id": "4338",
-      "date": "03/01/2027",
-      "time": "1:45 AM",
-      "league": "Football | Serie A",
-      "team1": "Monza",
-      "team2": "AC Milan",
-      "logo1": "https://img.sofascore.com/api/v1/team/2729/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2692/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
       "isHot": false,
       "visibility": "public",
       "streams": []
