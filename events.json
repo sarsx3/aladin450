@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Jan 2027, 07:55:23 PM BST",
-  "last_updated_iso": "2027-01-01T13:55:23.216Z",
+  "last_updated": "01 Jan 2027, 07:56:16 PM BST",
+  "last_updated_iso": "2027-01-01T13:56:16.285Z",
   "total_events": 106,
   "events": [
     {
@@ -296,6 +296,13 @@
           "name": "Server - 7",
           "url": "http://193.47.62.55/hls/BSSSAAAA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FOX DEPORTES FHD",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
