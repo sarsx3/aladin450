@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Jan 2027, 09:47:13 PM BST",
-  "last_updated_iso": "2027-01-01T15:47:13.992Z",
+  "last_updated": "01 Jan 2027, 09:48:27 PM BST",
+  "last_updated_iso": "2027-01-01T15:48:27.473Z",
   "total_events": 104,
   "events": [
     {
@@ -274,6 +274,20 @@
         {
           "name": "Bein Sports - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Paramount - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qrjbgp6nte/out/v1/1cad81791664437e915f50abf901d8eb/cenc.mpd?|drmScheme=clearkey&drmLicense=fd2e91bc92b95e8711b9ffa2b88c5138:7d9579f83dc2d1b69baf9222e82ed6f0",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SKY TOP EVENT FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
