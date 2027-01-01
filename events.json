@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Jan 2027, 02:15:26 PM BST",
-  "last_updated_iso": "2027-01-01T08:15:26.271Z",
+  "last_updated": "01 Jan 2027, 02:16:18 PM BST",
+  "last_updated_iso": "2027-01-01T08:16:18.908Z",
   "total_events": 108,
   "events": [
     {
@@ -82,6 +82,13 @@
         {
           "name": "Hd quality",
           "url": "http://80.97.161.64/r/d3/master.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "t sports hd",
+          "url": "http://s3.sm-monirul.top/@sm_iptv_bd/T.SPORTS/index.m3u8",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
