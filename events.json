@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Jan 2027, 03:13:17 PM BST",
-  "last_updated_iso": "2027-01-01T09:13:17.627Z",
+  "last_updated": "01 Jan 2027, 03:14:20 PM BST",
+  "last_updated_iso": "2027-01-01T09:14:20.569Z",
   "total_events": 107,
   "events": [
     {
@@ -160,6 +160,13 @@
         {
           "name": "TEN SPORTS HD",
           "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "FANCODE FHD",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
