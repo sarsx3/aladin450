@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Jan 2027, 03:03:15 AM BST",
-  "last_updated_iso": "2027-01-01T21:03:15.214Z",
+  "last_updated": "02 Jan 2027, 03:04:13 AM BST",
+  "last_updated_iso": "2027-01-01T21:04:13.901Z",
   "total_events": 106,
   "events": [
     {
@@ -216,6 +216,13 @@
         {
           "name": "Server - 9",
           "url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=4a1a8d4d0649b63289fe0c57a45ed608&txTime=6b37fe4c",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd?|drmScheme=clearkey&drmLicense=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
