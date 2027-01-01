@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Jan 2027, 09:51:14 PM BST",
-  "last_updated_iso": "2027-01-01T15:51:14.623Z",
+  "last_updated": "01 Jan 2027, 09:52:14 PM BST",
+  "last_updated_iso": "2027-01-01T15:52:14.347Z",
   "total_events": 104,
   "events": [
     {
@@ -768,6 +768,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "Paramount - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmrsjgavc0/out/v1/0e188d8f888e451f965853629f2894df/cenc.mpd|drmScheme=clearkey&drmLicense=39ef005742c0fcc14694012c8919b0bd:26ec532728fa32f8f9c4be5db7ac9af3",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ]
     },
@@ -816,6 +823,13 @@
           "name": "Server - 5",
           "url": "http://193.47.62.44/hls/J888.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563792_gqzm.m3u8?auth_key=1798818919-0-0-84dbfe53314b1497e0dbf4bf644072fe&token=0452345ebadbfeab&device=4&platform=rrty",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
