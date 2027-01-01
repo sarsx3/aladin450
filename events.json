@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Jan 2027, 10:31:16 PM BST",
-  "last_updated_iso": "2027-01-01T16:31:16.375Z",
+  "last_updated": "01 Jan 2027, 10:32:14 PM BST",
+  "last_updated_iso": "2027-01-01T16:32:14.584Z",
   "total_events": 128,
   "events": [
     {
@@ -1105,6 +1105,13 @@
           "name": "Server - 8",
           "url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=33c75eeedd59f89623649c4f2beab383&txTime=6b37fec4",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://t-prod-bd.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
