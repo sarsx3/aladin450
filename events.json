@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Jan 2027, 11:31:29 PM BST",
-  "last_updated_iso": "2027-01-02T17:31:29.552Z",
+  "last_updated": "02 Jan 2027, 11:32:13 PM BST",
+  "last_updated_iso": "2027-01-02T17:32:13.931Z",
   "total_events": 83,
   "events": [
     {
@@ -295,6 +295,27 @@
         {
           "name": "Server - 7",
           "url": "https://live1080.nyxelledgepipeline.com/live/channel13.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Paramount - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/urcrdbqeo5/out/v1/97c5fbcf2a1343ddb7bbf0aa9a777a78/cenc.mpd?|drmScheme=clearkey&drmLicense=ded202d6872f6eff62c1647efec8073c:fcb845cb3ba8906359ddd84153699ca2",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/srtzz3vfzb/out/v1/17ffb3da246943afa4f190a363176b64/cenc.mpd?|drmScheme=clearkey&drmLicense=f3a2d35931f07be1207a0cfeb98423a0:c5827c206fc1d5eb802da7c1a7de2ad6",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cpag9pgdng/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd?|drmScheme=clearkey&drmLicense=981b0790d9e2a84d374942493768ae3b:799e8e6d03233a19a8e18fbd7d988d10",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
