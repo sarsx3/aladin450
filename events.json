@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Jan 2027, 08:31:14 PM BST",
-  "last_updated_iso": "2027-01-02T14:31:14.404Z",
+  "last_updated": "02 Jan 2027, 08:32:14 PM BST",
+  "last_updated_iso": "2027-01-02T14:32:14.574Z",
   "total_events": 103,
   "events": [
     {
@@ -579,6 +579,20 @@
         {
           "name": "Hd quality",
           "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549186_gqzm.m3u8?auth_key=1798901076-0-0-7d6f1c667164170956a7387982fdb9ed&token=e66ccf9407e02cb3&device=4&platform=rrty",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Paramount - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0lp4tdltll/out/v1/e02653775404441a9b350e1e979f463a/cenc.mpd?|drmScheme=clearkey&drmLicense=a033667f9ec9dccdb8105f54ed758e76:646bacd76b85944c2905b7cf86487e6c",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipltvbwskn/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd?|drmScheme=clearkey&drmLicense=479e7103d0a8629ba0bf1d9d8b3c59f5:066173f713520655ec29cc7fb09958bb",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
