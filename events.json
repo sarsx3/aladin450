@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Jan 2027, 08:32:14 PM BST",
-  "last_updated_iso": "2027-01-02T14:32:14.574Z",
+  "last_updated": "02 Jan 2027, 08:33:13 PM BST",
+  "last_updated_iso": "2027-01-02T14:33:13.807Z",
   "total_events": 103,
   "events": [
     {
@@ -692,6 +692,27 @@
         {
           "name": "hd quality",
           "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549186_gqzm.m3u8?auth_key=1798901076-0-0-7d6f1c667164170956a7387982fdb9ed&token=e66ccf9407e02cb3&device=4&platform=rrty",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Paramount - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qigqyzuzvc/out/v1/645286332b10491eb7aa67f44513401f/cenc.mpd?|drmScheme=clearkey&drmLicense=fb54b833400020932e49f2f9c3556bf5:13a39bab91efff809e344045362046c0",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ow4ak0zj3u/out/v1/e912454c361d46d6a775661dcc932bf5/cenc.mpd?|drmScheme=clearkey&drmLicense=b9aa6252f5240ad99fc960106fdd87c2:55a5c6fc14f3563d4ab6986340855447",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rf8snex3nk/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd?|drmScheme=clearkey&drmLicense=87252f4644c78e30298eb093af222439:300c23682b4782578a5674193db332be",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
