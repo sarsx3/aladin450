@@ -1,7 +1,7 @@
 {
-  "last_updated": "02 Jan 2027, 10:30:28 PM BST",
-  "last_updated_iso": "2027-01-02T16:30:28.958Z",
-  "total_events": 97,
+  "last_updated": "02 Jan 2027, 10:31:14 PM BST",
+  "last_updated_iso": "2027-01-02T16:31:14.663Z",
+  "total_events": 96,
   "events": [
     {
       "id": "1",
@@ -1134,42 +1134,6 @@
           "name": "Server - 2",
           "url": "http://193.47.62.55/hls/J999AAAQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ]
-    },
-    {
-      "id": "4316",
-      "date": "02/01/2027",
-      "time": "10:30 PM",
-      "league": "Football | Saudi League",
-      "team1": "Qadisiya",
-      "team2": "Al Khaleej",
-      "logo1": "https://img.sofascore.com/api/v1/team/56027/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/167228/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "FOX DEPORTES FHD",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "FOX SOCCER+ HD",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd?|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "SportDigital FussBall",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
