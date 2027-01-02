@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Jan 2027, 09:53:13 PM BST",
-  "last_updated_iso": "2027-01-02T15:53:13.270Z",
+  "last_updated": "02 Jan 2027, 09:54:14 PM BST",
+  "last_updated_iso": "2027-01-02T15:54:14.627Z",
   "total_events": 97,
   "events": [
     {
@@ -621,6 +621,20 @@
           "name": "hd quality",
           "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798904849-0-0-b459e89efe88674adce316adcabde622&token=0aa57a84d0e62258&device=4&platform=rrty",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd?|drmScheme=clearkey&drmLicense=aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd server",
+          "url": "https://chatgpt.hereisman.net/playlist/63873/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
