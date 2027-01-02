@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Jan 2027, 07:36:19 PM BST",
-  "last_updated_iso": "2027-01-02T13:36:19.838Z",
+  "last_updated": "02 Jan 2027, 07:37:17 PM BST",
+  "last_updated_iso": "2027-01-02T13:37:17.007Z",
   "total_events": 104,
   "events": [
     {
@@ -535,6 +535,13 @@
         {
           "name": "CazeTv - Aq",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd?|drmScheme=clearkey&drmLicense=ac7abaa9c9481aacfbdac64fc3ec3312:c0c504a2ed2e70b879a650b8770a38c6",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd|drmScheme=clearkey&drmLicense=42abe3670cb60a0360df0701e990ff55:3c0c1d28a3e78d1339832a51b03bc3a5",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
