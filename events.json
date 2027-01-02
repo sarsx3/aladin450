@@ -1,6 +1,6 @@
 {
-  "last_updated": "02 Jan 2027, 08:10:26 PM BST",
-  "last_updated_iso": "2027-01-02T14:10:26.679Z",
+  "last_updated": "02 Jan 2027, 08:11:13 PM BST",
+  "last_updated_iso": "2027-01-02T14:11:13.484Z",
   "total_events": 103,
   "events": [
     {
@@ -671,6 +671,13 @@
         {
           "name": "cbs sports - aq",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd?|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549186_gqzm.m3u8?auth_key=1798901076-0-0-7d6f1c667164170956a7387982fdb9ed&token=e66ccf9407e02cb3&device=4&platform=rrty",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
